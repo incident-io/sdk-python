@@ -4142,7 +4142,6 @@ enum AlertRouteWhenAlertJoinsGroupV3Mode.ON_EACH_NEW_ALERT
 enum AlertRouteWhenAlertJoinsGroupV3Mode.ON_PRIORITY_INCREASE
 enum AlertRuleActionV3Type.CREATE_INCIDENT
 enum AlertRuleActionV3Type.ESCALATE
-enum AlertRuleActionV3Type.INVESTIGATE
 enum AlertRuleActionV3Type.POST_MICROSOFT_TEAMS
 enum AlertRuleActionV3Type.POST_SLACK
 enum AlertRuleEscalateActionV3Mode.ON_EACH_NEW_ALERT

@@ -4,7 +4,6 @@ from enum import StrEnum
 class AlertRuleActionV3Type(StrEnum):
     CREATE_INCIDENT = "create_incident"
     ESCALATE = "escalate"
-    INVESTIGATE = "investigate"
     POST_MICROSOFT_TEAMS = "post_microsoft_teams"
     POST_SLACK = "post_slack"
 

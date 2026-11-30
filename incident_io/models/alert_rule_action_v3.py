@@ -22,47 +22,46 @@ T = TypeVar("T", bound="AlertRuleActionV3")
 
 @_attrs_define(kw_only=True)
 class AlertRuleActionV3:
-    """One action a branch takes. Set type, and the object of the same name with the action's parameters. An investigate
-    action has no parameters.
+    """One action a branch takes. Set type, and the object of the same name with the action's parameters.
 
-        Example:
-            {'create_incident': {'auto_decline': False, 'incident_template': {'array_value': [{'literal': 'SEV123',
-                'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-                'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123', 'reference':
-                'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'escalate':
-                {'auto_cancel': True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
-                'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-                'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
-                'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users':
-                {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
-                'reference': 'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams': {'channel_visibility': 'public',
-                'channels': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal':
-                'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'post_slack': {'channel_visibility':
-                'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
-                {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'type': 'escalate'}
+    Example:
+        {'create_incident': {'auto_decline': False, 'incident_template': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
+            'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123', 'reference':
+            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'escalate':
+            {'auto_cancel': True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
+            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
+            'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams': {'channel_visibility': 'public',
+            'channels': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal':
+            'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'post_slack': {'channel_visibility':
+            'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
+            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'type': 'escalate'}
 
-        Attributes:
-            type_ (AlertRuleActionV3Type): Which action to take Example: escalate.
-            create_incident (AlertRuleCreateIncidentActionV3 | Unset): Create an incident from the alert, or attach it to
-                the incident its group already has Example: {'auto_decline': False, 'incident_template': {'array_value':
-                [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-                'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
-                'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}.
-            escalate (AlertRuleEscalateActionV3 | Unset): Page escalation paths or users about the alert. Set
-                escalation_paths, users, or both. Example: {'auto_cancel': True, 'escalation_paths': {'array_value':
-                [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-                'incident.severity'}}, 'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value':
-                [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-                'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}],
-                'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}.
-            id (str | Unset): Identifier for this action, unique within the set. The server assigns one when it is omitted.
-                Example: page-team.
-            post_microsoft_teams (AlertRulePostActionV3 | Unset): Post the alert to chat channels Example:
-                {'channel_visibility': 'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference':
-                'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}.
-            post_slack (AlertRulePostActionV3 | Unset): Post the alert to chat channels Example: {'channel_visibility':
-                'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
-                {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}.
+    Attributes:
+        type_ (AlertRuleActionV3Type): Which action to take Example: escalate.
+        create_incident (AlertRuleCreateIncidentActionV3 | Unset): Create an incident from the alert, or attach it to
+            the incident its group already has Example: {'auto_decline': False, 'incident_template': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}.
+        escalate (AlertRuleEscalateActionV3 | Unset): Page escalation paths or users about the alert. Set
+            escalation_paths, users, or both. Example: {'auto_cancel': True, 'escalation_paths': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}, 'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}],
+            'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}.
+        id (str | Unset): Identifier for this action, unique within the set. The server assigns one when it is omitted.
+            Example: page-team.
+        post_microsoft_teams (AlertRulePostActionV3 | Unset): Post the alert to chat channels Example:
+            {'channel_visibility': 'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference':
+            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}.
+        post_slack (AlertRulePostActionV3 | Unset): Post the alert to chat channels Example: {'channel_visibility':
+            'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
+            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}.
     """
 
     type_: AlertRuleActionV3Type
