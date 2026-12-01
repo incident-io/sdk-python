@@ -25,16 +25,22 @@ class AuditLogsReliabilityReviewRepositoryUpdatedV1:
     Example:
         {'action': 'reliability_review_repository.updated', 'actor': {'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'metadata':
             {'user_base_role_slug': 'admin', 'user_custom_role_slugs': 'engineering,security'}, 'name': 'John Doe', 'type':
-            'user'}, 'context': {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}, 'metadata': {'reviews':
-            'enabled'}, 'occurred_at': '2021-08-17T13:28:57.801578Z', 'targets': [{'id': '01FCNDV6P870EA6S7TK1DSYDG0',
-            'name': 'acme/api', 'type': 'code_repository'}], 'version': 1}
+            'user'}, 'context': {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}, 'metadata':
+            {'after_automatic_reviews': 'once_per_pull_request', 'after_draft_reviews': 'skip', 'after_no_issue_reviews':
+            'skip', 'before_automatic_reviews': 'organisation_default', 'before_draft_reviews': 'organisation_default',
+            'before_no_issue_reviews': 'organisation_default', 'changed': 'draft_reviews', 'reviews': 'enabled'},
+            'occurred_at': '2021-08-17T13:28:57.801578Z', 'targets': [{'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'name':
+            'acme/api', 'type': 'code_repository'}], 'version': 1}
 
     Attributes:
         action (str): The type of log entry that this is Example: reliability_review_repository.updated.
         actor (AuditLogActorV2):  Example: {'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'metadata': {'user_base_role_slug':
             'admin', 'user_custom_role_slugs': 'engineering,security'}, 'name': 'John Doe', 'type': 'user'}.
         context (AuditLogEntryContextV2):  Example: {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}.
-        metadata (AuditLogReliabilityReviewRepositoryUpdatedMetadataV2):  Example: {'reviews': 'enabled'}.
+        metadata (AuditLogReliabilityReviewRepositoryUpdatedMetadataV2):  Example: {'after_automatic_reviews':
+            'once_per_pull_request', 'after_draft_reviews': 'skip', 'after_no_issue_reviews': 'skip',
+            'before_automatic_reviews': 'organisation_default', 'before_draft_reviews': 'organisation_default',
+            'before_no_issue_reviews': 'organisation_default', 'changed': 'draft_reviews', 'reviews': 'enabled'}.
         occurred_at (datetime.datetime): When the entry occurred Example: 2021-08-17T13:28:57.801578Z.
         targets (list[AuditLogTargetV2]): The custom field that was created Example: [{'id':
             '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'acme/api', 'type': 'code_repository'}].

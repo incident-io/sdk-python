@@ -1360,6 +1360,9 @@ from .audit_logs_reliability_review_repository_updated_v1 import (
 from .audit_logs_reliability_review_repository_updated_v2 import (
     AuditLogsReliabilityReviewRepositoryUpdatedV2,
 )
+from .audit_logs_reliability_review_repository_updated_v3 import (
+    AuditLogsReliabilityReviewRepositoryUpdatedV3,
+)
 from .audit_logs_reliability_review_rule_created_v1 import (
     AuditLogsReliabilityReviewRuleCreatedV1,
 )
@@ -4135,6 +4138,7 @@ __all__ = (
     "AuditLogsRbacRoleUpdatedV2",
     "AuditLogsReliabilityReviewRepositoryUpdatedV1",
     "AuditLogsReliabilityReviewRepositoryUpdatedV2",
+    "AuditLogsReliabilityReviewRepositoryUpdatedV3",
     "AuditLogsReliabilityReviewRuleCreatedV1",
     "AuditLogsReliabilityReviewRuleDeletedV1",
     "AuditLogsReliabilityReviewRuleUpdatedV1",
