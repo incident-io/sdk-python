@@ -132,14 +132,14 @@ def sync_detailed(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    Each escalation pages at your default escalation urgency, and its priority field returns
-    that urgency's name.
+    Each escalation pages at your most urgent escalation urgency, and its priority field
+    returns that urgency's name. To choose a different one, use the V3 endpoint's urgency_id.
 
     When escalating via an escalation path, the escalation will follow the configured path
     with its levels and timeouts.
 
-    When escalating directly to users, they're notified at that urgency's default
-    interruption level (high or low), based on their notification rules.
+    When escalating directly to users, they will be notified at the escalation urgency's
+    default interruption level (high or low), using the user's notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
@@ -189,14 +189,14 @@ def sync(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    Each escalation pages at your default escalation urgency, and its priority field returns
-    that urgency's name.
+    Each escalation pages at your most urgent escalation urgency, and its priority field
+    returns that urgency's name. To choose a different one, use the V3 endpoint's urgency_id.
 
     When escalating via an escalation path, the escalation will follow the configured path
     with its levels and timeouts.
 
-    When escalating directly to users, they're notified at that urgency's default
-    interruption level (high or low), based on their notification rules.
+    When escalating directly to users, they will be notified at the escalation urgency's
+    default interruption level (high or low), using the user's notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
@@ -241,14 +241,14 @@ async def asyncio_detailed(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    Each escalation pages at your default escalation urgency, and its priority field returns
-    that urgency's name.
+    Each escalation pages at your most urgent escalation urgency, and its priority field
+    returns that urgency's name. To choose a different one, use the V3 endpoint's urgency_id.
 
     When escalating via an escalation path, the escalation will follow the configured path
     with its levels and timeouts.
 
-    When escalating directly to users, they're notified at that urgency's default
-    interruption level (high or low), based on their notification rules.
+    When escalating directly to users, they will be notified at the escalation urgency's
+    default interruption level (high or low), using the user's notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
@@ -296,14 +296,14 @@ async def asyncio(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    Each escalation pages at your default escalation urgency, and its priority field returns
-    that urgency's name.
+    Each escalation pages at your most urgent escalation urgency, and its priority field
+    returns that urgency's name. To choose a different one, use the V3 endpoint's urgency_id.
 
     When escalating via an escalation path, the escalation will follow the configured path
     with its levels and timeouts.
 
-    When escalating directly to users, they're notified at that urgency's default
-    interruption level (high or low), based on their notification rules.
+    When escalating directly to users, they will be notified at the escalation urgency's
+    default interruption level (high or low), using the user's notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
