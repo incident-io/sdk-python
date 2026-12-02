@@ -34,6 +34,7 @@ class IdentityV1RolesItem(StrEnum):
     POSTMORTEMS_MANAGE = "postmortems_manage"
     POST_INCIDENT_FLOW_OPT_OUT = "post_incident_flow_opt_out"
     PRIVATE_ESCALATION_WORKFLOWS_EDITOR = "private_escalation_workflows_editor"
+    PRIVATE_POLICIES_EDITOR = "private_policies_editor"
     PRIVATE_WORKFLOWS_EDITOR = "private_workflows_editor"
     SCHEDULES_EDITOR = "schedules_editor"
     SCHEDULES_READER = "schedules_reader"

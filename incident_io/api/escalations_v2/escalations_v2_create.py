@@ -132,12 +132,14 @@ def sync_detailed(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    When escalating via an escalation path, the escalation will follow the configured path
-    with its levels and timeouts, using your default [alert
-    priority](https://app.incident.io/~/settings/alerts/configuration/priorities).
+    Each escalation pages at your default escalation urgency, and its priority field returns
+    that urgency's name.
 
-    When escalating directly to users, they will receive a high-urgency
-    notification, based on their notification rules.
+    When escalating via an escalation path, the escalation will follow the configured path
+    with its levels and timeouts.
+
+    When escalating directly to users, they're notified at that urgency's default
+    interruption level (high or low), based on their notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
@@ -187,12 +189,14 @@ def sync(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    When escalating via an escalation path, the escalation will follow the configured path
-    with its levels and timeouts, using your default [alert
-    priority](https://app.incident.io/~/settings/alerts/configuration/priorities).
+    Each escalation pages at your default escalation urgency, and its priority field returns
+    that urgency's name.
 
-    When escalating directly to users, they will receive a high-urgency
-    notification, based on their notification rules.
+    When escalating via an escalation path, the escalation will follow the configured path
+    with its levels and timeouts.
+
+    When escalating directly to users, they're notified at that urgency's default
+    interruption level (high or low), based on their notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
@@ -237,12 +241,14 @@ async def asyncio_detailed(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    When escalating via an escalation path, the escalation will follow the configured path
-    with its levels and timeouts, using your default [alert
-    priority](https://app.incident.io/~/settings/alerts/configuration/priorities).
+    Each escalation pages at your default escalation urgency, and its priority field returns
+    that urgency's name.
 
-    When escalating directly to users, they will receive a high-urgency
-    notification, based on their notification rules.
+    When escalating via an escalation path, the escalation will follow the configured path
+    with its levels and timeouts.
+
+    When escalating directly to users, they're notified at that urgency's default
+    interruption level (high or low), based on their notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button
@@ -290,12 +296,14 @@ async def asyncio(
     An escalation pages people, either according to an escalation path, or directly to
     specific users. You must provide either an escalation_path_id OR user_ids, but not both.
 
-    When escalating via an escalation path, the escalation will follow the configured path
-    with its levels and timeouts, using your default [alert
-    priority](https://app.incident.io/~/settings/alerts/configuration/priorities).
+    Each escalation pages at your default escalation urgency, and its priority field returns
+    that urgency's name.
 
-    When escalating directly to users, they will receive a high-urgency
-    notification, based on their notification rules.
+    When escalating via an escalation path, the escalation will follow the configured path
+    with its levels and timeouts.
+
+    When escalating directly to users, they're notified at that urgency's default
+    interruption level (high or low), based on their notification rules.
 
     This endpoint is rate-limited to 60 requests per minute, since it is intended for
     interactive use cases (for example someone clicking a "escalate to team" button

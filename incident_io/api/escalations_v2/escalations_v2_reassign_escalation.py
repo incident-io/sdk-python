@@ -140,7 +140,7 @@ def sync_detailed(
 
     Use this when a page reached the wrong people. Reassigning creates a new escalation
     aimed at the targets you give, linked back to the original, and carries over the
-    original's title, description, priority, incident and alert so the page stays attached
+    original's title, description, escalation urgency, incident and alert so the page stays attached
     to the same alert and acknowledgements keep grouping under it.
 
     You must provide either an escalation_path_id OR user_ids, but not both. Both name
@@ -208,7 +208,7 @@ def sync(
 
     Use this when a page reached the wrong people. Reassigning creates a new escalation
     aimed at the targets you give, linked back to the original, and carries over the
-    original's title, description, priority, incident and alert so the page stays attached
+    original's title, description, escalation urgency, incident and alert so the page stays attached
     to the same alert and acknowledgements keep grouping under it.
 
     You must provide either an escalation_path_id OR user_ids, but not both. Both name
@@ -271,7 +271,7 @@ async def asyncio_detailed(
 
     Use this when a page reached the wrong people. Reassigning creates a new escalation
     aimed at the targets you give, linked back to the original, and carries over the
-    original's title, description, priority, incident and alert so the page stays attached
+    original's title, description, escalation urgency, incident and alert so the page stays attached
     to the same alert and acknowledgements keep grouping under it.
 
     You must provide either an escalation_path_id OR user_ids, but not both. Both name
@@ -337,7 +337,7 @@ async def asyncio(
 
     Use this when a page reached the wrong people. Reassigning creates a new escalation
     aimed at the targets you give, linked back to the original, and carries over the
-    original's title, description, priority, incident and alert so the page stays attached
+    original's title, description, escalation urgency, incident and alert so the page stays attached
     to the same alert and acknowledgements keep grouping under it.
 
     You must provide either an escalation_path_id OR user_ids, but not both. Both name

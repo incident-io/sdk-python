@@ -11,13 +11,13 @@ T = TypeVar("T", bound="EscalationPriorityV2")
 
 @_attrs_define(kw_only=True)
 class EscalationPriorityV2:
-    """The priority associated with this escalation.
+    """The escalation urgency this escalation pages with. This used to be the alert priority.
 
     Example:
-        {'name': 'P1'}
+        {'name': 'High'}
 
     Attributes:
-        name (str): The human readable label for this priority Example: P1.
+        name (str): The name of the escalation urgency this escalation pages with Example: High.
     """
 
     name: str

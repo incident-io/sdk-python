@@ -27,7 +27,7 @@ class EscalationsShowResultV2:
             'entered_grace_period', 'id': '01G0J1EXE7AXZ2C93K61WBPYEH', 'occurred_at': '2021-08-17T13:28:57.801578Z',
             'urgency': 'high', 'users': [{'email': 'lisa@incident.io', 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Lisa
             Karlin Curtis', 'role': 'owner', 'slack_user_id': 'U02AYNF2XJM'}]}], 'id': '01G0J1EXE7AXZ2C93K61WBPYEH',
-            'priority': {'name': 'P1'}, 'related_alerts': [{'alert_group_ids': ['01GW2G3V0S59R238FAHPDS1R66'],
+            'priority': {'name': 'High'}, 'related_alerts': [{'alert_group_ids': ['01GW2G3V0S59R238FAHPDS1R66'],
             'alert_source_id': '01GW2G3V0S59R238FAHPDS1R66', 'created_at': '2021-08-17T13:28:57.801578Z',
             'deduplication_key': '4293868629', 'description': 'CPU on the payments service has exceeded 75 percent for 5
             minutes', 'id': '01GW2G3V0S59R238FAHPDS1R66', 'resolved_at': '2021-08-17T14:28:57.801578Z', 'source_url':
@@ -49,7 +49,7 @@ class EscalationsShowResultV2:
             'entered_grace_period', 'id': '01G0J1EXE7AXZ2C93K61WBPYEH', 'occurred_at': '2021-08-17T13:28:57.801578Z',
             'urgency': 'high', 'users': [{'email': 'lisa@incident.io', 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Lisa
             Karlin Curtis', 'role': 'owner', 'slack_user_id': 'U02AYNF2XJM'}]}], 'id': '01G0J1EXE7AXZ2C93K61WBPYEH',
-            'priority': {'name': 'P1'}, 'related_alerts': [{'alert_group_ids': ['01GW2G3V0S59R238FAHPDS1R66'],
+            'priority': {'name': 'High'}, 'related_alerts': [{'alert_group_ids': ['01GW2G3V0S59R238FAHPDS1R66'],
             'alert_source_id': '01GW2G3V0S59R238FAHPDS1R66', 'created_at': '2021-08-17T13:28:57.801578Z',
             'deduplication_key': '4293868629', 'description': 'CPU on the payments service has exceeded 75 percent for 5
             minutes', 'id': '01GW2G3V0S59R238FAHPDS1R66', 'resolved_at': '2021-08-17T14:28:57.801578Z', 'source_url':
