@@ -120,7 +120,8 @@ def sync_detailed(
 ) -> Response[Any | ErrorResponse]:
     """DestroyEntry Catalog V2
 
-     Archives a catalog entry.
+     Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that
+    lists those rules.
 
     Args:
         id (str): ID of this catalog entry Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -151,7 +152,8 @@ def sync(
 ) -> Any | ErrorResponse | None:
     """DestroyEntry Catalog V2
 
-     Archives a catalog entry.
+     Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that
+    lists those rules.
 
     Args:
         id (str): ID of this catalog entry Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -177,7 +179,8 @@ async def asyncio_detailed(
 ) -> Response[Any | ErrorResponse]:
     """DestroyEntry Catalog V2
 
-     Archives a catalog entry.
+     Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that
+    lists those rules.
 
     Args:
         id (str): ID of this catalog entry Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -206,7 +209,8 @@ async def asyncio(
 ) -> Any | ErrorResponse | None:
     """DestroyEntry Catalog V2
 
-     Archives a catalog entry.
+     Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that
+    lists those rules.
 
     Args:
         id (str): ID of this catalog entry Example: 01FCNDV6P870EA6S7TK1DSYDG0.

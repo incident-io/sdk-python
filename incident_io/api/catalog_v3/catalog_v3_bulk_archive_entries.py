@@ -133,7 +133,9 @@ def sync_detailed(
 
     Entries that don't exist, are already archived, or belong to a different catalog type are skipped
     and don't fail the request. If any of the entries set attributes that you don't have permission to
-    clear, the request fails with a 403 that lists those entries, and no entries are archived.
+    clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert
+    rules depend on any of the entries, the request fails with a 422 that lists those rules, and no
+    entries are archived.
 
     Args:
         body (CatalogBulkArchiveEntriesPayloadV3):  Example: {'catalog_type_id':
@@ -172,7 +174,9 @@ def sync(
 
     Entries that don't exist, are already archived, or belong to a different catalog type are skipped
     and don't fail the request. If any of the entries set attributes that you don't have permission to
-    clear, the request fails with a 403 that lists those entries, and no entries are archived.
+    clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert
+    rules depend on any of the entries, the request fails with a 422 that lists those rules, and no
+    entries are archived.
 
     Args:
         body (CatalogBulkArchiveEntriesPayloadV3):  Example: {'catalog_type_id':
@@ -206,7 +210,9 @@ async def asyncio_detailed(
 
     Entries that don't exist, are already archived, or belong to a different catalog type are skipped
     and don't fail the request. If any of the entries set attributes that you don't have permission to
-    clear, the request fails with a 403 that lists those entries, and no entries are archived.
+    clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert
+    rules depend on any of the entries, the request fails with a 422 that lists those rules, and no
+    entries are archived.
 
     Args:
         body (CatalogBulkArchiveEntriesPayloadV3):  Example: {'catalog_type_id':
@@ -243,7 +249,9 @@ async def asyncio(
 
     Entries that don't exist, are already archived, or belong to a different catalog type are skipped
     and don't fail the request. If any of the entries set attributes that you don't have permission to
-    clear, the request fails with a 403 that lists those entries, and no entries are archived.
+    clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert
+    rules depend on any of the entries, the request fails with a 422 that lists those rules, and no
+    entries are archived.
 
     Args:
         body (CatalogBulkArchiveEntriesPayloadV3):  Example: {'catalog_type_id':
