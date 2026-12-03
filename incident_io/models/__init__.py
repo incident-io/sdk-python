@@ -701,6 +701,15 @@ from .audit_logs_alert_chat_message_template_updated_v1 import (
 from .audit_logs_alert_chat_message_template_updated_v2 import (
     AuditLogsAlertChatMessageTemplateUpdatedV2,
 )
+from .audit_logs_alert_grouping_preference_created_v1 import (
+    AuditLogsAlertGroupingPreferenceCreatedV1,
+)
+from .audit_logs_alert_grouping_preference_deleted_v1 import (
+    AuditLogsAlertGroupingPreferenceDeletedV1,
+)
+from .audit_logs_alert_grouping_preference_updated_v1 import (
+    AuditLogsAlertGroupingPreferenceUpdatedV1,
+)
 from .audit_logs_alert_priority_created_v1 import AuditLogsAlertPriorityCreatedV1
 from .audit_logs_alert_priority_created_v2 import AuditLogsAlertPriorityCreatedV2
 from .audit_logs_alert_priority_deleted_v1 import AuditLogsAlertPriorityDeletedV1
@@ -719,6 +728,9 @@ from .audit_logs_alert_route_deleted_v1 import AuditLogsAlertRouteDeletedV1
 from .audit_logs_alert_route_deleted_v2 import AuditLogsAlertRouteDeletedV2
 from .audit_logs_alert_route_updated_v1 import AuditLogsAlertRouteUpdatedV1
 from .audit_logs_alert_route_updated_v2 import AuditLogsAlertRouteUpdatedV2
+from .audit_logs_alert_rule_created_v1 import AuditLogsAlertRuleCreatedV1
+from .audit_logs_alert_rule_deleted_v1 import AuditLogsAlertRuleDeletedV1
+from .audit_logs_alert_rule_updated_v1 import AuditLogsAlertRuleUpdatedV1
 from .audit_logs_alert_schema_updated_v1 import AuditLogsAlertSchemaUpdatedV1
 from .audit_logs_alert_schema_updated_v2 import AuditLogsAlertSchemaUpdatedV2
 from .audit_logs_alert_scrubbed_v1 import AuditLogsAlertScrubbedV1
@@ -3859,6 +3871,9 @@ __all__ = (
     "AuditLogsAlertChatMessageTemplateDeletedV2",
     "AuditLogsAlertChatMessageTemplateUpdatedV1",
     "AuditLogsAlertChatMessageTemplateUpdatedV2",
+    "AuditLogsAlertGroupingPreferenceCreatedV1",
+    "AuditLogsAlertGroupingPreferenceDeletedV1",
+    "AuditLogsAlertGroupingPreferenceUpdatedV1",
     "AuditLogsAlertPriorityCreatedV1",
     "AuditLogsAlertPriorityCreatedV2",
     "AuditLogsAlertPriorityDeletedV1",
@@ -3873,6 +3888,9 @@ __all__ = (
     "AuditLogsAlertRouteDeletedV2",
     "AuditLogsAlertRouteUpdatedV1",
     "AuditLogsAlertRouteUpdatedV2",
+    "AuditLogsAlertRuleCreatedV1",
+    "AuditLogsAlertRuleDeletedV1",
+    "AuditLogsAlertRuleUpdatedV1",
     "AuditLogsAlertSchemaUpdatedV1",
     "AuditLogsAlertSchemaUpdatedV2",
     "AuditLogsAlertScrubbedV1",

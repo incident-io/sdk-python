@@ -11,6 +11,7 @@ class ErrorResponseType(StrEnum):
     NOT_ACCEPTABLE = "not_acceptable"
     NOT_FOUND = "not_found"
     PAYLOAD_TOO_LARGE = "payload_too_large"
+    PAYMENT_REQUIRED = "payment_required"
     PRECONDITION_FAILED = "precondition_failed"
     RATE_LIMIT_REACHED = "rate_limit_reached"
     REQUEST_TIMEOUT = "request_timeout"
