@@ -455,6 +455,12 @@ from .api_keys_update_payload_v1_team_role_names_item import (
     APIKeysUpdatePayloadV1TeamRoleNamesItem,
 )
 from .api_keys_update_result_v1 import APIKeysUpdateResultV1
+from .audit_log_access_grant_changed_metadata_v2 import (
+    AuditLogAccessGrantChangedMetadataV2,
+)
+from .audit_log_access_grant_setting_changed_metadata_v2 import (
+    AuditLogAccessGrantSettingChangedMetadataV2,
+)
 from .audit_log_actor_metadata_v2 import AuditLogActorMetadataV2
 from .audit_log_actor_v2 import AuditLogActorV2
 from .audit_log_actor_v2_type import AuditLogActorV2Type
@@ -617,6 +623,12 @@ from .audit_log_schedule_override_metadata_v2 import AuditLogScheduleOverrideMet
 from .audit_log_scim_group_seat_mapping_changed_metadata_v2 import (
     AuditLogSCIMGroupSeatMappingChangedMetadataV2,
 )
+from .audit_log_status_page_approval_rule_updated_metadata_v2 import (
+    AuditLogStatusPageApprovalRuleUpdatedMetadataV2,
+)
+from .audit_log_status_page_incident_update_approval_bypassed_metadata_v2 import (
+    AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2,
+)
 from .audit_log_target_v2 import AuditLogTargetV2
 from .audit_log_target_v2_type import AuditLogTargetV2Type
 from .audit_log_telemetry_data_source_access_inheritance_changed_metadata_v2 import (
@@ -663,6 +675,12 @@ from .audit_log_user_role_membership_changed_metadata_v2 import (
 from .audit_log_user_scim_group_mapping_changed_metadata_v2 import (
     AuditLogUserSCIMGroupMappingChangedMetadataV2,
 )
+from .audit_logs_access_grant_archived_v1 import AuditLogsAccessGrantArchivedV1
+from .audit_logs_access_grant_created_v1 import AuditLogsAccessGrantCreatedV1
+from .audit_logs_access_grant_setting_updated_v1 import (
+    AuditLogsAccessGrantSettingUpdatedV1,
+)
+from .audit_logs_access_grant_updated_v1 import AuditLogsAccessGrantUpdatedV1
 from .audit_logs_activity_log_scrubbed_v1 import AuditLogsActivityLogScrubbedV1
 from .audit_logs_activity_log_scrubbed_v2 import AuditLogsActivityLogScrubbedV2
 from .audit_logs_alert_chat_message_template_created_v1 import (
@@ -1456,10 +1474,25 @@ from .audit_logs_severity_deleted_v1 import AuditLogsSeverityDeletedV1
 from .audit_logs_severity_deleted_v2 import AuditLogsSeverityDeletedV2
 from .audit_logs_severity_updated_v1 import AuditLogsSeverityUpdatedV1
 from .audit_logs_severity_updated_v2 import AuditLogsSeverityUpdatedV2
+from .audit_logs_status_page_approval_rule_updated_v1 import (
+    AuditLogsStatusPageApprovalRuleUpdatedV1,
+)
 from .audit_logs_status_page_created_v1 import AuditLogsStatusPageCreatedV1
 from .audit_logs_status_page_created_v2 import AuditLogsStatusPageCreatedV2
 from .audit_logs_status_page_deleted_v1 import AuditLogsStatusPageDeletedV1
 from .audit_logs_status_page_deleted_v2 import AuditLogsStatusPageDeletedV2
+from .audit_logs_status_page_incident_update_approval_bypassed_v1 import (
+    AuditLogsStatusPageIncidentUpdateApprovalBypassedV1,
+)
+from .audit_logs_status_page_incident_update_approval_requested_v1 import (
+    AuditLogsStatusPageIncidentUpdateApprovalRequestedV1,
+)
+from .audit_logs_status_page_incident_update_approval_revoked_v1 import (
+    AuditLogsStatusPageIncidentUpdateApprovalRevokedV1,
+)
+from .audit_logs_status_page_incident_update_approved_v1 import (
+    AuditLogsStatusPageIncidentUpdateApprovedV1,
+)
 from .audit_logs_status_page_sub_page_created_v1 import (
     AuditLogsStatusPageSubPageCreatedV1,
 )
@@ -3723,6 +3756,8 @@ __all__ = (
     "AnnouncementTemplatesUpdateResultV2",
     "AuditLogAPIKeyExpiryMetadataV2",
     "AuditLogAPIKeyExpiryPolicyUpdatedMetadataV2",
+    "AuditLogAccessGrantChangedMetadataV2",
+    "AuditLogAccessGrantSettingChangedMetadataV2",
     "AuditLogActorMetadataV2",
     "AuditLogActorV2",
     "AuditLogActorV2Type",
@@ -3781,6 +3816,8 @@ __all__ = (
     "AuditLogReliabilityReviewSpendLimitUpdatedMetadataV2",
     "AuditLogSCIMGroupSeatMappingChangedMetadataV2",
     "AuditLogScheduleOverrideMetadataV2",
+    "AuditLogStatusPageApprovalRuleUpdatedMetadataV2",
+    "AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2",
     "AuditLogTargetV2",
     "AuditLogTargetV2Type",
     "AuditLogTelemetryDataSourceAccessInheritanceChangedMetadataV2",
@@ -3810,6 +3847,10 @@ __all__ = (
     "AuditLogsAPIKeyRotatedV3",
     "AuditLogsAPIKeyUpdatedV1",
     "AuditLogsAPIKeyUpdatedV2",
+    "AuditLogsAccessGrantArchivedV1",
+    "AuditLogsAccessGrantCreatedV1",
+    "AuditLogsAccessGrantSettingUpdatedV1",
+    "AuditLogsAccessGrantUpdatedV1",
     "AuditLogsActivityLogScrubbedV1",
     "AuditLogsActivityLogScrubbedV2",
     "AuditLogsAlertChatMessageTemplateCreatedV1",
@@ -4196,10 +4237,15 @@ __all__ = (
     "AuditLogsSeverityDeletedV2",
     "AuditLogsSeverityUpdatedV1",
     "AuditLogsSeverityUpdatedV2",
+    "AuditLogsStatusPageApprovalRuleUpdatedV1",
     "AuditLogsStatusPageCreatedV1",
     "AuditLogsStatusPageCreatedV2",
     "AuditLogsStatusPageDeletedV1",
     "AuditLogsStatusPageDeletedV2",
+    "AuditLogsStatusPageIncidentUpdateApprovalBypassedV1",
+    "AuditLogsStatusPageIncidentUpdateApprovalRequestedV1",
+    "AuditLogsStatusPageIncidentUpdateApprovalRevokedV1",
+    "AuditLogsStatusPageIncidentUpdateApprovedV1",
     "AuditLogsStatusPageSubPageCreatedV1",
     "AuditLogsStatusPageSubPageCreatedV2",
     "AuditLogsStatusPageSubPageDeletedV1",

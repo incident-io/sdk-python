@@ -2,6 +2,8 @@ from enum import StrEnum
 
 
 class AuditLogTargetV2Type(StrEnum):
+    ACCESS_GRANT = "access_grant"
+    ACCESS_GRANT_SETTING = "access_grant_setting"
     ACTIVITY_LOG = "activity_log"
     ALERT = "alert"
     ALERT_CHAT_MESSAGE_TEMPLATE = "alert_chat_message_template"
@@ -74,6 +76,9 @@ class AuditLogTargetV2Type(StrEnum):
     SECRET = "secret"
     SEVERITY = "severity"
     STATUS_PAGE = "status_page"
+    STATUS_PAGE_APPROVAL_RULE = "status_page_approval_rule"
+    STATUS_PAGE_INCIDENT = "status_page_incident"
+    STATUS_PAGE_INCIDENT_UPDATE = "status_page_incident_update"
     STATUS_PAGE_SUB_PAGE = "status_page_sub_page"
     STATUS_PAGE_TEMPLATE = "status_page_template"
     TEAM_ROLE = "team_role"
