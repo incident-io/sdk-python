@@ -5,6 +5,7 @@ class APIKeyRoleV1Name(StrEnum):
     ACCESS_CONTROL_MANAGE = "access_control_manage"
     ACT_ON_BEHALF_OF_USERS = "act_on_behalf_of_users"
     API_KEYS_MANAGE = "api_keys_manage"
+    AUDIT_LOGS_VIEWER = "audit_logs_viewer"
     CALL_TRANSCRIPTS_VIEWER = "call_transcripts_viewer"
     CATALOG_EDITOR = "catalog_editor"
     CATALOG_VIEWER = "catalog_viewer"
