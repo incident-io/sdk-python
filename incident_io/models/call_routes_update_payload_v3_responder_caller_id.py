@@ -1,0 +1,19 @@
+from enum import StrEnum
+
+
+class CallRoutesUpdatePayloadV3ResponderCallerId(StrEnum):
+    ONCALL_NUMBER = "oncall_number"
+    ROUTE_NUMBER = "route_number"
+
+    def __str__(self) -> str:
+        return str(self.value)
+
+    @classmethod
+    def _missing_(cls, value: object) -> "CallRoutesUpdatePayloadV3ResponderCallerId":
+        """Accept a value added to the API after this SDK was built."""
+        if not isinstance(value, str):
+            return super()._missing_(value)  # type: ignore[return-value]
+        unknown = str.__new__(cls, value)
+        unknown._name_ = value
+        unknown._value_ = value
+        return unknown

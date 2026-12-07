@@ -142,7 +142,10 @@ def sync_detailed(
 ) -> Response[ErrorResponse | EscalationPathTemplatesListResultV2]:
     """List Escalation Path Templates V2
 
-     List active escalation path templates.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
+    template branches on escalation urgency.
+
+    List active escalation path templates.
 
     Args:
         page_size (int | Unset): Integer number of records to return Default: 25. Example: 25.
@@ -180,7 +183,10 @@ def sync(
 ) -> ErrorResponse | EscalationPathTemplatesListResultV2 | None:
     """List Escalation Path Templates V2
 
-     List active escalation path templates.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
+    template branches on escalation urgency.
+
+    List active escalation path templates.
 
     Args:
         page_size (int | Unset): Integer number of records to return Default: 25. Example: 25.
@@ -213,7 +219,10 @@ async def asyncio_detailed(
 ) -> Response[ErrorResponse | EscalationPathTemplatesListResultV2]:
     """List Escalation Path Templates V2
 
-     List active escalation path templates.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
+    template branches on escalation urgency.
+
+    List active escalation path templates.
 
     Args:
         page_size (int | Unset): Integer number of records to return Default: 25. Example: 25.
@@ -249,7 +258,10 @@ async def asyncio(
 ) -> ErrorResponse | EscalationPathTemplatesListResultV2 | None:
     """List Escalation Path Templates V2
 
-     List active escalation path templates.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
+    template branches on escalation urgency.
+
+    List active escalation path templates.
 
     Args:
         page_size (int | Unset): Integer number of records to return Default: 25. Example: 25.
@@ -273,3 +285,57 @@ async def asyncio(
             search=search,
         )
     ).parsed
+
+
+# --- deprecation markers added by scripts/mark_deprecated.py ---
+import functools as _functools  # noqa: E402
+import warnings as _warnings  # noqa: E402
+
+_DEPRECATION_MESSAGE = "GET /v2/escalation_path_templates is deprecated and will be removed. See https://api-docs.incident.io/ for the replacement."
+
+# sync() calls sync_detailed(), and both are wrapped, so a single user call
+# would warn twice — the second time with a stacklevel pointing inside the SDK,
+# which under -W error blames us for the user's call. This suppresses the inner
+# warning. Module-level rather than thread-local because it is only ever set
+# for the duration of one synchronous call frame.
+_warning_in_progress = False
+
+
+def _deprecated(_fn):
+    @_functools.wraps(_fn)
+    def _wrapper(*args, **kwargs):
+        global _warning_in_progress
+        if _warning_in_progress:
+            return _fn(*args, **kwargs)
+        _warnings.warn(_DEPRECATION_MESSAGE, DeprecationWarning, stacklevel=2)
+        _warning_in_progress = True
+        try:
+            return _fn(*args, **kwargs)
+        finally:
+            _warning_in_progress = False
+
+    return _wrapper
+
+
+def _deprecated_async(_fn):
+    # `async def`, so the result stays a coroutine function under
+    # inspect.iscoroutinefunction. See this module's docstring.
+    @_functools.wraps(_fn)
+    async def _wrapper(*args, **kwargs):
+        global _warning_in_progress
+        if _warning_in_progress:
+            return await _fn(*args, **kwargs)
+        _warnings.warn(_DEPRECATION_MESSAGE, DeprecationWarning, stacklevel=2)
+        _warning_in_progress = True
+        try:
+            return await _fn(*args, **kwargs)
+        finally:
+            _warning_in_progress = False
+
+    return _wrapper
+
+
+sync_detailed = _deprecated(sync_detailed)
+sync = _deprecated(sync)
+asyncio_detailed = _deprecated_async(asyncio_detailed)
+asyncio = _deprecated_async(asyncio)

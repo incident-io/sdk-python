@@ -62,8 +62,8 @@ class EscalationV2:
             '2021-08-17T13:28:57.801578Z', 'urgency': 'high', 'users': [{'email': 'lisa@incident.io', 'id':
             '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Lisa Karlin Curtis', 'role': 'owner', 'slack_user_id': 'U02AYNF2XJM'}]}].
         id (str): Unique ID of the escalation Example: 01G0J1EXE7AXZ2C93K61WBPYEH.
-        priority (EscalationPriorityV2): The escalation urgency this escalation pages with. This used to be the alert
-            priority. Example: {'name': 'High'}.
+        priority (EscalationPriorityV2): Deprecated: use urgency in Escalations V3 or the _v2 escalation webhooks. The
+            escalation urgency this escalation pages with. This used to be the alert priority. Example: {'name': 'High'}.
         related_alerts (list[AlertSlimV2]): Alerts related to this escalation Example: [{'alert_group_ids':
             ['01GW2G3V0S59R238FAHPDS1R66'], 'alert_source_id': '01GW2G3V0S59R238FAHPDS1R66', 'created_at':
             '2021-08-17T13:28:57.801578Z', 'deduplication_key': '4293868629', 'description': 'CPU on the payments service

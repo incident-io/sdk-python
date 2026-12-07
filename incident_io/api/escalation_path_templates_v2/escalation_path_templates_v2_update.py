@@ -141,7 +141,9 @@ def sync_detailed(
 ) -> Response[ErrorResponse | EscalationPathTemplatesUpdateResultV2]:
     """Update Escalation Path Templates V2
 
-     Update a particular escalation path template.
+     Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.
+
+    Update a particular escalation path template.
 
     Args:
         id (str): Unique identifier for this template. Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -223,7 +225,9 @@ def sync(
 ) -> ErrorResponse | EscalationPathTemplatesUpdateResultV2 | None:
     """Update Escalation Path Templates V2
 
-     Update a particular escalation path template.
+     Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.
+
+    Update a particular escalation path template.
 
     Args:
         id (str): Unique identifier for this template. Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -300,7 +304,9 @@ async def asyncio_detailed(
 ) -> Response[ErrorResponse | EscalationPathTemplatesUpdateResultV2]:
     """Update Escalation Path Templates V2
 
-     Update a particular escalation path template.
+     Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.
+
+    Update a particular escalation path template.
 
     Args:
         id (str): Unique identifier for this template. Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -380,7 +386,9 @@ async def asyncio(
 ) -> ErrorResponse | EscalationPathTemplatesUpdateResultV2 | None:
     """Update Escalation Path Templates V2
 
-     Update a particular escalation path template.
+     Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.
+
+    Update a particular escalation path template.
 
     Args:
         id (str): Unique identifier for this template. Example: 01FCNDV6P870EA6S7TK1DSYDG0.
@@ -449,3 +457,57 @@ async def asyncio(
             body=body,
         )
     ).parsed
+
+
+# --- deprecation markers added by scripts/mark_deprecated.py ---
+import functools as _functools  # noqa: E402
+import warnings as _warnings  # noqa: E402
+
+_DEPRECATION_MESSAGE = "PUT /v2/escalation_path_templates/{} is deprecated and will be removed. See https://api-docs.incident.io/ for the replacement."
+
+# sync() calls sync_detailed(), and both are wrapped, so a single user call
+# would warn twice — the second time with a stacklevel pointing inside the SDK,
+# which under -W error blames us for the user's call. This suppresses the inner
+# warning. Module-level rather than thread-local because it is only ever set
+# for the duration of one synchronous call frame.
+_warning_in_progress = False
+
+
+def _deprecated(_fn):
+    @_functools.wraps(_fn)
+    def _wrapper(*args, **kwargs):
+        global _warning_in_progress
+        if _warning_in_progress:
+            return _fn(*args, **kwargs)
+        _warnings.warn(_DEPRECATION_MESSAGE, DeprecationWarning, stacklevel=2)
+        _warning_in_progress = True
+        try:
+            return _fn(*args, **kwargs)
+        finally:
+            _warning_in_progress = False
+
+    return _wrapper
+
+
+def _deprecated_async(_fn):
+    # `async def`, so the result stays a coroutine function under
+    # inspect.iscoroutinefunction. See this module's docstring.
+    @_functools.wraps(_fn)
+    async def _wrapper(*args, **kwargs):
+        global _warning_in_progress
+        if _warning_in_progress:
+            return await _fn(*args, **kwargs)
+        _warnings.warn(_DEPRECATION_MESSAGE, DeprecationWarning, stacklevel=2)
+        _warning_in_progress = True
+        try:
+            return await _fn(*args, **kwargs)
+        finally:
+            _warning_in_progress = False
+
+    return _wrapper
+
+
+sync_detailed = _deprecated(sync_detailed)
+sync = _deprecated(sync)
+asyncio_detailed = _deprecated_async(asyncio_detailed)
+asyncio = _deprecated_async(asyncio)

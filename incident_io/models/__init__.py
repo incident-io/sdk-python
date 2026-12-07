@@ -1671,53 +1671,101 @@ from .audit_logs_workflow_updated_v2 import AuditLogsWorkflowUpdatedV2
 from .call_route_allowed_caller_v2 import CallRouteAllowedCallerV2
 from .call_route_option_v2 import CallRouteOptionV2
 from .call_route_option_v2_digit import CallRouteOptionV2Digit
+from .call_route_option_v3 import CallRouteOptionV3
+from .call_route_option_v3_digit import CallRouteOptionV3Digit
 from .call_route_path_node_level_v2 import CallRoutePathNodeLevelV2
+from .call_route_path_node_level_v3 import CallRoutePathNodeLevelV3
 from .call_route_path_node_payload_v2 import CallRoutePathNodePayloadV2
 from .call_route_path_node_payload_v2_type import CallRoutePathNodePayloadV2Type
+from .call_route_path_node_payload_v3 import CallRoutePathNodePayloadV3
+from .call_route_path_node_payload_v3_type import CallRoutePathNodePayloadV3Type
 from .call_route_path_node_v2 import CallRoutePathNodeV2
 from .call_route_path_node_v2_type import CallRoutePathNodeV2Type
+from .call_route_path_node_v3 import CallRoutePathNodeV3
+from .call_route_path_node_v3_type import CallRoutePathNodeV3Type
 from .call_route_path_node_voicemail_v2 import CallRoutePathNodeVoicemailV2
 from .call_route_target_v2 import CallRouteTargetV2
 from .call_route_target_v2_schedule_mode import CallRouteTargetV2ScheduleMode
 from .call_route_target_v2_type import CallRouteTargetV2Type
 from .call_route_target_v2_urgency import CallRouteTargetV2Urgency
+from .call_route_target_v3 import CallRouteTargetV3
+from .call_route_target_v3_interruption_level import CallRouteTargetV3InterruptionLevel
+from .call_route_target_v3_schedule_mode import CallRouteTargetV3ScheduleMode
+from .call_route_target_v3_type import CallRouteTargetV3Type
 from .call_route_v2 import CallRouteV2
 from .call_route_v2_current_state import CallRouteV2CurrentState
 from .call_route_v2_custom_language import CallRouteV2CustomLanguage
 from .call_route_v2_phone_number_type import CallRouteV2PhoneNumberType
 from .call_route_v2_responder_caller_id import CallRouteV2ResponderCallerId
+from .call_route_v3 import CallRouteV3
+from .call_route_v3_current_state import CallRouteV3CurrentState
+from .call_route_v3_custom_language import CallRouteV3CustomLanguage
+from .call_route_v3_phone_number_type import CallRouteV3PhoneNumberType
+from .call_route_v3_responder_caller_id import CallRouteV3ResponderCallerId
 from .call_routes_create_allowed_caller_payload_v2 import (
     CallRoutesCreateAllowedCallerPayloadV2,
 )
+from .call_routes_create_allowed_caller_payload_v3 import (
+    CallRoutesCreateAllowedCallerPayloadV3,
+)
 from .call_routes_create_allowed_caller_result_v2 import (
     CallRoutesCreateAllowedCallerResultV2,
+)
+from .call_routes_create_allowed_caller_result_v3 import (
+    CallRoutesCreateAllowedCallerResultV3,
 )
 from .call_routes_create_option_payload_v2 import CallRoutesCreateOptionPayloadV2
 from .call_routes_create_option_payload_v2_digit import (
     CallRoutesCreateOptionPayloadV2Digit,
 )
+from .call_routes_create_option_payload_v3 import CallRoutesCreateOptionPayloadV3
+from .call_routes_create_option_payload_v3_digit import (
+    CallRoutesCreateOptionPayloadV3Digit,
+)
 from .call_routes_create_option_result_v2 import CallRoutesCreateOptionResultV2
+from .call_routes_create_option_result_v3 import CallRoutesCreateOptionResultV3
 from .call_routes_list_allowed_callers_result_v2 import (
     CallRoutesListAllowedCallersResultV2,
 )
+from .call_routes_list_allowed_callers_result_v3 import (
+    CallRoutesListAllowedCallersResultV3,
+)
 from .call_routes_list_options_result_v2 import CallRoutesListOptionsResultV2
+from .call_routes_list_options_result_v3 import CallRoutesListOptionsResultV3
 from .call_routes_list_result_v2 import CallRoutesListResultV2
+from .call_routes_list_result_v3 import CallRoutesListResultV3
 from .call_routes_show_allowed_caller_result_v2 import (
     CallRoutesShowAllowedCallerResultV2,
 )
+from .call_routes_show_allowed_caller_result_v3 import (
+    CallRoutesShowAllowedCallerResultV3,
+)
 from .call_routes_show_option_result_v2 import CallRoutesShowOptionResultV2
+from .call_routes_show_option_result_v3 import CallRoutesShowOptionResultV3
 from .call_routes_show_result_v2 import CallRoutesShowResultV2
+from .call_routes_show_result_v3 import CallRoutesShowResultV3
 from .call_routes_update_allowed_caller_payload_v2 import (
     CallRoutesUpdateAllowedCallerPayloadV2,
 )
+from .call_routes_update_allowed_caller_payload_v3 import (
+    CallRoutesUpdateAllowedCallerPayloadV3,
+)
 from .call_routes_update_allowed_caller_result_v2 import (
     CallRoutesUpdateAllowedCallerResultV2,
+)
+from .call_routes_update_allowed_caller_result_v3 import (
+    CallRoutesUpdateAllowedCallerResultV3,
 )
 from .call_routes_update_option_payload_v2 import CallRoutesUpdateOptionPayloadV2
 from .call_routes_update_option_payload_v2_digit import (
     CallRoutesUpdateOptionPayloadV2Digit,
 )
+from .call_routes_update_option_payload_v3 import CallRoutesUpdateOptionPayloadV3
+from .call_routes_update_option_payload_v3_digit import (
+    CallRoutesUpdateOptionPayloadV3Digit,
+)
 from .call_routes_update_option_result_v2 import CallRoutesUpdateOptionResultV2
+from .call_routes_update_option_result_v3 import CallRoutesUpdateOptionResultV3
 from .call_routes_update_payload_v2 import CallRoutesUpdatePayloadV2
 from .call_routes_update_payload_v2_custom_language import (
     CallRoutesUpdatePayloadV2CustomLanguage,
@@ -1725,7 +1773,15 @@ from .call_routes_update_payload_v2_custom_language import (
 from .call_routes_update_payload_v2_responder_caller_id import (
     CallRoutesUpdatePayloadV2ResponderCallerId,
 )
+from .call_routes_update_payload_v3 import CallRoutesUpdatePayloadV3
+from .call_routes_update_payload_v3_custom_language import (
+    CallRoutesUpdatePayloadV3CustomLanguage,
+)
+from .call_routes_update_payload_v3_responder_caller_id import (
+    CallRoutesUpdatePayloadV3ResponderCallerId,
+)
 from .call_routes_update_result_v2 import CallRoutesUpdateResultV2
+from .call_routes_update_result_v3 import CallRoutesUpdateResultV3
 from .call_session_v2 import CallSessionV2
 from .call_sessions_list_result_v2 import CallSessionsListResultV2
 from .call_transcript_entries_list_result_v2 import CallTranscriptEntriesListResultV2
@@ -1942,6 +1998,8 @@ from .engine_param_binding_value_v2 import EngineParamBindingValueV2
 from .engine_param_binding_value_v3 import EngineParamBindingValueV3
 from .engine_param_v2 import EngineParamV2
 from .engine_param_v2_allowed_value_types_item import EngineParamV2AllowedValueTypesItem
+from .engine_param_v3 import EngineParamV3
+from .engine_param_v3_allowed_value_types_item import EngineParamV3AllowedValueTypesItem
 from .engine_reference_v2 import EngineReferenceV2
 from .error_debug import ErrorDebug
 from .error_rate_limit import ErrorRateLimit
@@ -1954,17 +2012,32 @@ from .escalation_creator_v2 import EscalationCreatorV2
 from .escalation_event_v2 import EscalationEventV2
 from .escalation_event_v2_event import EscalationEventV2Event
 from .escalation_event_v2_urgency import EscalationEventV2Urgency
+from .escalation_event_v3 import EscalationEventV3
+from .escalation_event_v3_event import EscalationEventV3Event
+from .escalation_event_v3_interruption_level import EscalationEventV3InterruptionLevel
 from .escalation_path_node_delay_v2 import EscalationPathNodeDelayV2
 from .escalation_path_node_delay_v2_delay_interval_condition import (
     EscalationPathNodeDelayV2DelayIntervalCondition,
 )
+from .escalation_path_node_delay_v3 import EscalationPathNodeDelayV3
+from .escalation_path_node_delay_v3_delay_interval_condition import (
+    EscalationPathNodeDelayV3DelayIntervalCondition,
+)
 from .escalation_path_node_escalation_path_v2 import EscalationPathNodeEscalationPathV2
+from .escalation_path_node_escalation_path_v3 import EscalationPathNodeEscalationPathV3
 from .escalation_path_node_if_else_payload_v2 import EscalationPathNodeIfElsePayloadV2
+from .escalation_path_node_if_else_payload_v3 import EscalationPathNodeIfElsePayloadV3
 from .escalation_path_node_if_else_v2 import EscalationPathNodeIfElseV2
+from .escalation_path_node_if_else_v3 import EscalationPathNodeIfElseV3
 from .escalation_path_node_level_v2 import EscalationPathNodeLevelV2
 from .escalation_path_node_level_v2_ack_mode import EscalationPathNodeLevelV2AckMode
 from .escalation_path_node_level_v2_time_to_ack_interval_condition import (
     EscalationPathNodeLevelV2TimeToAckIntervalCondition,
+)
+from .escalation_path_node_level_v3 import EscalationPathNodeLevelV3
+from .escalation_path_node_level_v3_ack_mode import EscalationPathNodeLevelV3AckMode
+from .escalation_path_node_level_v3_time_to_ack_interval_condition import (
+    EscalationPathNodeLevelV3TimeToAckIntervalCondition,
 )
 from .escalation_path_node_level_with_binding_payload_v2 import (
     EscalationPathNodeLevelWithBindingPayloadV2,
@@ -1975,6 +2048,15 @@ from .escalation_path_node_level_with_binding_payload_v2_ack_mode import (
 from .escalation_path_node_level_with_binding_payload_v2_time_to_ack_interval_condition import (
     EscalationPathNodeLevelWithBindingPayloadV2TimeToAckIntervalCondition,
 )
+from .escalation_path_node_level_with_binding_payload_v3 import (
+    EscalationPathNodeLevelWithBindingPayloadV3,
+)
+from .escalation_path_node_level_with_binding_payload_v3_ack_mode import (
+    EscalationPathNodeLevelWithBindingPayloadV3AckMode,
+)
+from .escalation_path_node_level_with_binding_payload_v3_time_to_ack_interval_condition import (
+    EscalationPathNodeLevelWithBindingPayloadV3TimeToAckIntervalCondition,
+)
 from .escalation_path_node_level_with_binding_v2 import (
     EscalationPathNodeLevelWithBindingV2,
 )
@@ -1984,9 +2066,22 @@ from .escalation_path_node_level_with_binding_v2_ack_mode import (
 from .escalation_path_node_level_with_binding_v2_time_to_ack_interval_condition import (
     EscalationPathNodeLevelWithBindingV2TimeToAckIntervalCondition,
 )
+from .escalation_path_node_level_with_binding_v3 import (
+    EscalationPathNodeLevelWithBindingV3,
+)
+from .escalation_path_node_level_with_binding_v3_ack_mode import (
+    EscalationPathNodeLevelWithBindingV3AckMode,
+)
+from .escalation_path_node_level_with_binding_v3_time_to_ack_interval_condition import (
+    EscalationPathNodeLevelWithBindingV3TimeToAckIntervalCondition,
+)
 from .escalation_path_node_notify_channel_v2 import EscalationPathNodeNotifyChannelV2
 from .escalation_path_node_notify_channel_v2_time_to_ack_interval_condition import (
     EscalationPathNodeNotifyChannelV2TimeToAckIntervalCondition,
+)
+from .escalation_path_node_notify_channel_v3 import EscalationPathNodeNotifyChannelV3
+from .escalation_path_node_notify_channel_v3_time_to_ack_interval_condition import (
+    EscalationPathNodeNotifyChannelV3TimeToAckIntervalCondition,
 )
 from .escalation_path_node_notify_channel_with_binding_payload_v2 import (
     EscalationPathNodeNotifyChannelWithBindingPayloadV2,
@@ -1994,24 +2089,50 @@ from .escalation_path_node_notify_channel_with_binding_payload_v2 import (
 from .escalation_path_node_notify_channel_with_binding_payload_v2_time_to_ack_interval_condition import (
     EscalationPathNodeNotifyChannelWithBindingPayloadV2TimeToAckIntervalCondition,
 )
+from .escalation_path_node_notify_channel_with_binding_payload_v3 import (
+    EscalationPathNodeNotifyChannelWithBindingPayloadV3,
+)
+from .escalation_path_node_notify_channel_with_binding_payload_v3_time_to_ack_interval_condition import (
+    EscalationPathNodeNotifyChannelWithBindingPayloadV3TimeToAckIntervalCondition,
+)
 from .escalation_path_node_notify_channel_with_binding_v2 import (
     EscalationPathNodeNotifyChannelWithBindingV2,
 )
 from .escalation_path_node_notify_channel_with_binding_v2_time_to_ack_interval_condition import (
     EscalationPathNodeNotifyChannelWithBindingV2TimeToAckIntervalCondition,
 )
+from .escalation_path_node_notify_channel_with_binding_v3 import (
+    EscalationPathNodeNotifyChannelWithBindingV3,
+)
+from .escalation_path_node_notify_channel_with_binding_v3_time_to_ack_interval_condition import (
+    EscalationPathNodeNotifyChannelWithBindingV3TimeToAckIntervalCondition,
+)
 from .escalation_path_node_payload_v2 import EscalationPathNodePayloadV2
 from .escalation_path_node_payload_v2_type import EscalationPathNodePayloadV2Type
+from .escalation_path_node_payload_v3 import EscalationPathNodePayloadV3
+from .escalation_path_node_payload_v3_type import EscalationPathNodePayloadV3Type
 from .escalation_path_node_repeat_v2 import EscalationPathNodeRepeatV2
+from .escalation_path_node_repeat_v3 import EscalationPathNodeRepeatV3
 from .escalation_path_node_v2 import EscalationPathNodeV2
 from .escalation_path_node_v2_type import EscalationPathNodeV2Type
+from .escalation_path_node_v3 import EscalationPathNodeV3
+from .escalation_path_node_v3_type import EscalationPathNodeV3Type
 from .escalation_path_repeat_config_v2 import EscalationPathRepeatConfigV2
+from .escalation_path_repeat_config_v3 import EscalationPathRepeatConfigV3
 from .escalation_path_retry_config_v2 import EscalationPathRetryConfigV2
+from .escalation_path_retry_config_v3 import EscalationPathRetryConfigV3
 from .escalation_path_round_robin_config_v2 import EscalationPathRoundRobinConfigV2
+from .escalation_path_round_robin_config_v3 import EscalationPathRoundRobinConfigV3
 from .escalation_path_target_v2 import EscalationPathTargetV2
 from .escalation_path_target_v2_schedule_mode import EscalationPathTargetV2ScheduleMode
 from .escalation_path_target_v2_type import EscalationPathTargetV2Type
 from .escalation_path_target_v2_urgency import EscalationPathTargetV2Urgency
+from .escalation_path_target_v3 import EscalationPathTargetV3
+from .escalation_path_target_v3_interruption_level import (
+    EscalationPathTargetV3InterruptionLevel,
+)
+from .escalation_path_target_v3_schedule_mode import EscalationPathTargetV3ScheduleMode
+from .escalation_path_target_v3_type import EscalationPathTargetV3Type
 from .escalation_path_target_with_binding_payload_v2 import (
     EscalationPathTargetWithBindingPayloadV2,
 )
@@ -2024,6 +2145,18 @@ from .escalation_path_target_with_binding_payload_v2_type import (
 from .escalation_path_target_with_binding_payload_v2_urgency import (
     EscalationPathTargetWithBindingPayloadV2Urgency,
 )
+from .escalation_path_target_with_binding_payload_v3 import (
+    EscalationPathTargetWithBindingPayloadV3,
+)
+from .escalation_path_target_with_binding_payload_v3_interruption_level import (
+    EscalationPathTargetWithBindingPayloadV3InterruptionLevel,
+)
+from .escalation_path_target_with_binding_payload_v3_schedule_mode import (
+    EscalationPathTargetWithBindingPayloadV3ScheduleMode,
+)
+from .escalation_path_target_with_binding_payload_v3_type import (
+    EscalationPathTargetWithBindingPayloadV3Type,
+)
 from .escalation_path_target_with_binding_v2 import EscalationPathTargetWithBindingV2
 from .escalation_path_target_with_binding_v2_schedule_mode import (
     EscalationPathTargetWithBindingV2ScheduleMode,
@@ -2034,64 +2167,125 @@ from .escalation_path_target_with_binding_v2_type import (
 from .escalation_path_target_with_binding_v2_urgency import (
     EscalationPathTargetWithBindingV2Urgency,
 )
+from .escalation_path_target_with_binding_v3 import EscalationPathTargetWithBindingV3
+from .escalation_path_target_with_binding_v3_interruption_level import (
+    EscalationPathTargetWithBindingV3InterruptionLevel,
+)
+from .escalation_path_target_with_binding_v3_schedule_mode import (
+    EscalationPathTargetWithBindingV3ScheduleMode,
+)
+from .escalation_path_target_with_binding_v3_type import (
+    EscalationPathTargetWithBindingV3Type,
+)
 from .escalation_path_template_node_if_else_payload_v2 import (
     EscalationPathTemplateNodeIfElsePayloadV2,
 )
+from .escalation_path_template_node_if_else_payload_v3 import (
+    EscalationPathTemplateNodeIfElsePayloadV3,
+)
 from .escalation_path_template_node_if_else_v2 import EscalationPathTemplateNodeIfElseV2
+from .escalation_path_template_node_if_else_v3 import EscalationPathTemplateNodeIfElseV3
 from .escalation_path_template_node_payload_v2 import (
     EscalationPathTemplateNodePayloadV2,
 )
 from .escalation_path_template_node_payload_v2_type import (
     EscalationPathTemplateNodePayloadV2Type,
 )
+from .escalation_path_template_node_payload_v3 import (
+    EscalationPathTemplateNodePayloadV3,
+)
+from .escalation_path_template_node_payload_v3_type import (
+    EscalationPathTemplateNodePayloadV3Type,
+)
 from .escalation_path_template_node_v2 import EscalationPathTemplateNodeV2
 from .escalation_path_template_node_v2_type import EscalationPathTemplateNodeV2Type
+from .escalation_path_template_node_v3 import EscalationPathTemplateNodeV3
+from .escalation_path_template_node_v3_type import EscalationPathTemplateNodeV3Type
 from .escalation_path_template_v2 import EscalationPathTemplateV2
+from .escalation_path_template_v3 import EscalationPathTemplateV3
 from .escalation_path_templates_create_payload_v2 import (
     EscalationPathTemplatesCreatePayloadV2,
+)
+from .escalation_path_templates_create_payload_v3 import (
+    EscalationPathTemplatesCreatePayloadV3,
 )
 from .escalation_path_templates_create_result_v2 import (
     EscalationPathTemplatesCreateResultV2,
 )
+from .escalation_path_templates_create_result_v3 import (
+    EscalationPathTemplatesCreateResultV3,
+)
 from .escalation_path_templates_list_result_v2 import (
     EscalationPathTemplatesListResultV2,
+)
+from .escalation_path_templates_list_result_v3 import (
+    EscalationPathTemplatesListResultV3,
 )
 from .escalation_path_templates_show_result_v2 import (
     EscalationPathTemplatesShowResultV2,
 )
+from .escalation_path_templates_show_result_v3 import (
+    EscalationPathTemplatesShowResultV3,
+)
 from .escalation_path_templates_update_payload_v2 import (
     EscalationPathTemplatesUpdatePayloadV2,
+)
+from .escalation_path_templates_update_payload_v3 import (
+    EscalationPathTemplatesUpdatePayloadV3,
 )
 from .escalation_path_templates_update_result_v2 import (
     EscalationPathTemplatesUpdateResultV2,
 )
+from .escalation_path_templates_update_result_v3 import (
+    EscalationPathTemplatesUpdateResultV3,
+)
 from .escalation_path_v2 import EscalationPathV2
 from .escalation_path_v2_kind import EscalationPathV2Kind
 from .escalation_path_v2_param_bindings import EscalationPathV2ParamBindings
+from .escalation_path_v3 import EscalationPathV3
+from .escalation_path_v3_kind import EscalationPathV3Kind
+from .escalation_path_v3_param_bindings import EscalationPathV3ParamBindings
 from .escalation_paths_create_payload_v2 import EscalationPathsCreatePayloadV2
 from .escalation_paths_create_payload_v2_kind import EscalationPathsCreatePayloadV2Kind
 from .escalation_paths_create_payload_v2_param_bindings import (
     EscalationPathsCreatePayloadV2ParamBindings,
 )
+from .escalation_paths_create_payload_v3 import EscalationPathsCreatePayloadV3
+from .escalation_paths_create_payload_v3_kind import EscalationPathsCreatePayloadV3Kind
+from .escalation_paths_create_payload_v3_param_bindings import (
+    EscalationPathsCreatePayloadV3ParamBindings,
+)
 from .escalation_paths_create_result_v2 import EscalationPathsCreateResultV2
+from .escalation_paths_create_result_v3 import EscalationPathsCreateResultV3
 from .escalation_paths_list_result_v2 import EscalationPathsListResultV2
+from .escalation_paths_list_result_v3 import EscalationPathsListResultV3
 from .escalation_paths_show_result_v2 import EscalationPathsShowResultV2
+from .escalation_paths_show_result_v3 import EscalationPathsShowResultV3
 from .escalation_paths_update_payload_v2 import EscalationPathsUpdatePayloadV2
 from .escalation_paths_update_payload_v2_kind import EscalationPathsUpdatePayloadV2Kind
 from .escalation_paths_update_payload_v2_param_bindings import (
     EscalationPathsUpdatePayloadV2ParamBindings,
 )
+from .escalation_paths_update_payload_v3 import EscalationPathsUpdatePayloadV3
+from .escalation_paths_update_payload_v3_kind import EscalationPathsUpdatePayloadV3Kind
+from .escalation_paths_update_payload_v3_param_bindings import (
+    EscalationPathsUpdatePayloadV3ParamBindings,
+)
 from .escalation_paths_update_result_v2 import EscalationPathsUpdateResultV2
+from .escalation_paths_update_result_v3 import EscalationPathsUpdateResultV3
 from .escalation_priority_v2 import EscalationPriorityV2
 from .escalation_respond_snooze_details_payload_v2 import (
     EscalationRespondSnoozeDetailsPayloadV2,
 )
+from .escalation_urgency_slim_v3 import EscalationUrgencySlimV3
 from .escalation_user_response_options_v2 import EscalationUserResponseOptionsV2
 from .escalation_user_response_options_v2_available_actions_item import (
     EscalationUserResponseOptionsV2AvailableActionsItem,
 )
 from .escalation_v2 import EscalationV2
 from .escalation_v2_status import EscalationV2Status
+from .escalation_v3 import EscalationV3
+from .escalation_v3_status import EscalationV3Status
 from .escalation_with_status_change_v2 import EscalationWithStatusChangeV2
 from .escalation_with_status_change_v2_new_status import (
     EscalationWithStatusChangeV2NewStatus,
@@ -2099,20 +2293,42 @@ from .escalation_with_status_change_v2_new_status import (
 from .escalation_with_status_change_v2_previous_status import (
     EscalationWithStatusChangeV2PreviousStatus,
 )
+from .escalation_with_status_change_v3 import EscalationWithStatusChangeV3
+from .escalation_with_status_change_v3_new_status import (
+    EscalationWithStatusChangeV3NewStatus,
+)
+from .escalation_with_status_change_v3_previous_status import (
+    EscalationWithStatusChangeV3PreviousStatus,
+)
 from .escalations_check_escalation_permissions_payload_v2 import (
     EscalationsCheckEscalationPermissionsPayloadV2,
+)
+from .escalations_check_escalation_permissions_payload_v3 import (
+    EscalationsCheckEscalationPermissionsPayloadV3,
 )
 from .escalations_check_escalation_permissions_result_v2 import (
     EscalationsCheckEscalationPermissionsResultV2,
 )
+from .escalations_check_escalation_permissions_result_v3 import (
+    EscalationsCheckEscalationPermissionsResultV3,
+)
 from .escalations_create_payload_v2 import EscalationsCreatePayloadV2
+from .escalations_create_payload_v3 import EscalationsCreatePayloadV3
 from .escalations_create_result_v2 import EscalationsCreateResultV2
+from .escalations_create_result_v3 import EscalationsCreateResultV3
 from .escalations_list_result_v2 import EscalationsListResultV2
+from .escalations_list_result_v3 import EscalationsListResultV3
 from .escalations_reassign_escalation_payload_v2 import (
     EscalationsReassignEscalationPayloadV2,
 )
+from .escalations_reassign_escalation_payload_v3 import (
+    EscalationsReassignEscalationPayloadV3,
+)
 from .escalations_reassign_escalation_result_v2 import (
     EscalationsReassignEscalationResultV2,
+)
+from .escalations_reassign_escalation_result_v3 import (
+    EscalationsReassignEscalationResultV3,
 )
 from .escalations_respond_escalation_payload_v2 import (
     EscalationsRespondEscalationPayloadV2,
@@ -2120,7 +2336,14 @@ from .escalations_respond_escalation_payload_v2 import (
 from .escalations_respond_escalation_payload_v2_response import (
     EscalationsRespondEscalationPayloadV2Response,
 )
+from .escalations_respond_escalation_payload_v3 import (
+    EscalationsRespondEscalationPayloadV3,
+)
+from .escalations_respond_escalation_payload_v3_response import (
+    EscalationsRespondEscalationPayloadV3Response,
+)
 from .escalations_show_result_v2 import EscalationsShowResultV2
+from .escalations_show_result_v3 import EscalationsShowResultV3
 from .escalations_v2_list_alert import EscalationsV2ListAlert
 from .escalations_v2_list_created_at import EscalationsV2ListCreatedAt
 from .escalations_v2_list_escalation_path import EscalationsV2ListEscalationPath
@@ -2128,6 +2351,14 @@ from .escalations_v2_list_idempotency_key import EscalationsV2ListIdempotencyKey
 from .escalations_v2_list_incident import EscalationsV2ListIncident
 from .escalations_v2_list_status import EscalationsV2ListStatus
 from .escalations_v2_list_updated_at import EscalationsV2ListUpdatedAt
+from .escalations_v3_list_alert import EscalationsV3ListAlert
+from .escalations_v3_list_created_at import EscalationsV3ListCreatedAt
+from .escalations_v3_list_escalation_path import EscalationsV3ListEscalationPath
+from .escalations_v3_list_idempotency_key import EscalationsV3ListIdempotencyKey
+from .escalations_v3_list_incident import EscalationsV3ListIncident
+from .escalations_v3_list_status import EscalationsV3ListStatus
+from .escalations_v3_list_updated_at import EscalationsV3ListUpdatedAt
+from .escalations_v3_list_urgency import EscalationsV3ListUrgency
 from .expression_branch_payload_v2 import ExpressionBranchPayloadV2
 from .expression_branch_payload_v3 import ExpressionBranchPayloadV3
 from .expression_branch_v2 import ExpressionBranchV2
@@ -3197,11 +3428,23 @@ from .webhooks_private_escalation_created_v1_response_body import (
 from .webhooks_private_escalation_created_v1_response_body_event_type import (
     WebhooksPrivateEscalationCreatedV1ResponseBodyEventType,
 )
+from .webhooks_private_escalation_created_v2_response_body import (
+    WebhooksPrivateEscalationCreatedV2ResponseBody,
+)
+from .webhooks_private_escalation_created_v2_response_body_event_type import (
+    WebhooksPrivateEscalationCreatedV2ResponseBodyEventType,
+)
 from .webhooks_private_escalation_status_updated_v1_response_body import (
     WebhooksPrivateEscalationStatusUpdatedV1ResponseBody,
 )
 from .webhooks_private_escalation_status_updated_v1_response_body_event_type import (
     WebhooksPrivateEscalationStatusUpdatedV1ResponseBodyEventType,
+)
+from .webhooks_private_escalation_status_updated_v2_response_body import (
+    WebhooksPrivateEscalationStatusUpdatedV2ResponseBody,
+)
+from .webhooks_private_escalation_status_updated_v2_response_body_event_type import (
+    WebhooksPrivateEscalationStatusUpdatedV2ResponseBodyEventType,
 )
 from .webhooks_private_incident_action_created_v1_response_body import (
     WebhooksPrivateIncidentActionCreatedV1ResponseBody,
@@ -3287,11 +3530,23 @@ from .webhooks_public_escalation_created_v1_response_body import (
 from .webhooks_public_escalation_created_v1_response_body_event_type import (
     WebhooksPublicEscalationCreatedV1ResponseBodyEventType,
 )
+from .webhooks_public_escalation_created_v2_response_body import (
+    WebhooksPublicEscalationCreatedV2ResponseBody,
+)
+from .webhooks_public_escalation_created_v2_response_body_event_type import (
+    WebhooksPublicEscalationCreatedV2ResponseBodyEventType,
+)
 from .webhooks_public_escalation_status_updated_v1_response_body import (
     WebhooksPublicEscalationStatusUpdatedV1ResponseBody,
 )
 from .webhooks_public_escalation_status_updated_v1_response_body_event_type import (
     WebhooksPublicEscalationStatusUpdatedV1ResponseBodyEventType,
+)
+from .webhooks_public_escalation_status_updated_v2_response_body import (
+    WebhooksPublicEscalationStatusUpdatedV2ResponseBody,
+)
+from .webhooks_public_escalation_status_updated_v2_response_body_event_type import (
+    WebhooksPublicEscalationStatusUpdatedV2ResponseBodyEventType,
 )
 from .webhooks_public_incident_action_created_v1_response_body import (
     WebhooksPublicIncidentActionCreatedV1ResponseBody,
@@ -3384,8 +3639,11 @@ from .webhooks_status_page_incident_update_shared_v1_response_body_event_type im
     WebhooksStatusPageIncidentUpdateSharedV1ResponseBodyEventType,
 )
 from .weekday_interval_config_v2 import WeekdayIntervalConfigV2
+from .weekday_interval_config_v3 import WeekdayIntervalConfigV3
 from .weekday_interval_v2 import WeekdayIntervalV2
 from .weekday_interval_v2_weekday import WeekdayIntervalV2Weekday
+from .weekday_interval_v3 import WeekdayIntervalV3
+from .weekday_interval_v3_weekday import WeekdayIntervalV3Weekday
 from .workflow_actor_v2 import WorkflowActorV2
 from .workflow_delay_v2 import WorkflowDelayV2
 from .workflow_form_field_payload_v2 import WorkflowFormFieldPayloadV2
@@ -4348,41 +4606,77 @@ __all__ = (
     "CallRouteAllowedCallerV2",
     "CallRouteOptionV2",
     "CallRouteOptionV2Digit",
+    "CallRouteOptionV3",
+    "CallRouteOptionV3Digit",
     "CallRoutePathNodeLevelV2",
+    "CallRoutePathNodeLevelV3",
     "CallRoutePathNodePayloadV2",
     "CallRoutePathNodePayloadV2Type",
+    "CallRoutePathNodePayloadV3",
+    "CallRoutePathNodePayloadV3Type",
     "CallRoutePathNodeV2",
     "CallRoutePathNodeV2Type",
+    "CallRoutePathNodeV3",
+    "CallRoutePathNodeV3Type",
     "CallRoutePathNodeVoicemailV2",
     "CallRouteTargetV2",
     "CallRouteTargetV2ScheduleMode",
     "CallRouteTargetV2Type",
     "CallRouteTargetV2Urgency",
+    "CallRouteTargetV3",
+    "CallRouteTargetV3InterruptionLevel",
+    "CallRouteTargetV3ScheduleMode",
+    "CallRouteTargetV3Type",
     "CallRouteV2",
     "CallRouteV2CurrentState",
     "CallRouteV2CustomLanguage",
     "CallRouteV2PhoneNumberType",
     "CallRouteV2ResponderCallerId",
+    "CallRouteV3",
+    "CallRouteV3CurrentState",
+    "CallRouteV3CustomLanguage",
+    "CallRouteV3PhoneNumberType",
+    "CallRouteV3ResponderCallerId",
     "CallRoutesCreateAllowedCallerPayloadV2",
+    "CallRoutesCreateAllowedCallerPayloadV3",
     "CallRoutesCreateAllowedCallerResultV2",
+    "CallRoutesCreateAllowedCallerResultV3",
     "CallRoutesCreateOptionPayloadV2",
     "CallRoutesCreateOptionPayloadV2Digit",
+    "CallRoutesCreateOptionPayloadV3",
+    "CallRoutesCreateOptionPayloadV3Digit",
     "CallRoutesCreateOptionResultV2",
+    "CallRoutesCreateOptionResultV3",
     "CallRoutesListAllowedCallersResultV2",
+    "CallRoutesListAllowedCallersResultV3",
     "CallRoutesListOptionsResultV2",
+    "CallRoutesListOptionsResultV3",
     "CallRoutesListResultV2",
+    "CallRoutesListResultV3",
     "CallRoutesShowAllowedCallerResultV2",
+    "CallRoutesShowAllowedCallerResultV3",
     "CallRoutesShowOptionResultV2",
+    "CallRoutesShowOptionResultV3",
     "CallRoutesShowResultV2",
+    "CallRoutesShowResultV3",
     "CallRoutesUpdateAllowedCallerPayloadV2",
+    "CallRoutesUpdateAllowedCallerPayloadV3",
     "CallRoutesUpdateAllowedCallerResultV2",
+    "CallRoutesUpdateAllowedCallerResultV3",
     "CallRoutesUpdateOptionPayloadV2",
     "CallRoutesUpdateOptionPayloadV2Digit",
+    "CallRoutesUpdateOptionPayloadV3",
+    "CallRoutesUpdateOptionPayloadV3Digit",
     "CallRoutesUpdateOptionResultV2",
+    "CallRoutesUpdateOptionResultV3",
     "CallRoutesUpdatePayloadV2",
     "CallRoutesUpdatePayloadV2CustomLanguage",
     "CallRoutesUpdatePayloadV2ResponderCallerId",
+    "CallRoutesUpdatePayloadV3",
+    "CallRoutesUpdatePayloadV3CustomLanguage",
+    "CallRoutesUpdatePayloadV3ResponderCallerId",
     "CallRoutesUpdateResultV2",
+    "CallRoutesUpdateResultV3",
     "CallSessionV2",
     "CallSessionsListResultV2",
     "CallTranscriptEntriesListResultV2",
@@ -4553,6 +4847,8 @@ __all__ = (
     "EngineParamBindingValueV3",
     "EngineParamV2",
     "EngineParamV2AllowedValueTypesItem",
+    "EngineParamV3",
+    "EngineParamV3AllowedValueTypesItem",
     "EngineReferenceV2",
     "ErrorDebug",
     "ErrorRateLimit",
@@ -4565,91 +4861,176 @@ __all__ = (
     "EscalationEventV2",
     "EscalationEventV2Event",
     "EscalationEventV2Urgency",
+    "EscalationEventV3",
+    "EscalationEventV3Event",
+    "EscalationEventV3InterruptionLevel",
     "EscalationPathNodeDelayV2",
     "EscalationPathNodeDelayV2DelayIntervalCondition",
+    "EscalationPathNodeDelayV3",
+    "EscalationPathNodeDelayV3DelayIntervalCondition",
     "EscalationPathNodeEscalationPathV2",
+    "EscalationPathNodeEscalationPathV3",
     "EscalationPathNodeIfElsePayloadV2",
+    "EscalationPathNodeIfElsePayloadV3",
     "EscalationPathNodeIfElseV2",
+    "EscalationPathNodeIfElseV3",
     "EscalationPathNodeLevelV2",
     "EscalationPathNodeLevelV2AckMode",
     "EscalationPathNodeLevelV2TimeToAckIntervalCondition",
+    "EscalationPathNodeLevelV3",
+    "EscalationPathNodeLevelV3AckMode",
+    "EscalationPathNodeLevelV3TimeToAckIntervalCondition",
     "EscalationPathNodeLevelWithBindingPayloadV2",
     "EscalationPathNodeLevelWithBindingPayloadV2AckMode",
     "EscalationPathNodeLevelWithBindingPayloadV2TimeToAckIntervalCondition",
+    "EscalationPathNodeLevelWithBindingPayloadV3",
+    "EscalationPathNodeLevelWithBindingPayloadV3AckMode",
+    "EscalationPathNodeLevelWithBindingPayloadV3TimeToAckIntervalCondition",
     "EscalationPathNodeLevelWithBindingV2",
     "EscalationPathNodeLevelWithBindingV2AckMode",
     "EscalationPathNodeLevelWithBindingV2TimeToAckIntervalCondition",
+    "EscalationPathNodeLevelWithBindingV3",
+    "EscalationPathNodeLevelWithBindingV3AckMode",
+    "EscalationPathNodeLevelWithBindingV3TimeToAckIntervalCondition",
     "EscalationPathNodeNotifyChannelV2",
     "EscalationPathNodeNotifyChannelV2TimeToAckIntervalCondition",
+    "EscalationPathNodeNotifyChannelV3",
+    "EscalationPathNodeNotifyChannelV3TimeToAckIntervalCondition",
     "EscalationPathNodeNotifyChannelWithBindingPayloadV2",
     "EscalationPathNodeNotifyChannelWithBindingPayloadV2TimeToAckIntervalCondition",
+    "EscalationPathNodeNotifyChannelWithBindingPayloadV3",
+    "EscalationPathNodeNotifyChannelWithBindingPayloadV3TimeToAckIntervalCondition",
     "EscalationPathNodeNotifyChannelWithBindingV2",
     "EscalationPathNodeNotifyChannelWithBindingV2TimeToAckIntervalCondition",
+    "EscalationPathNodeNotifyChannelWithBindingV3",
+    "EscalationPathNodeNotifyChannelWithBindingV3TimeToAckIntervalCondition",
     "EscalationPathNodePayloadV2",
     "EscalationPathNodePayloadV2Type",
+    "EscalationPathNodePayloadV3",
+    "EscalationPathNodePayloadV3Type",
     "EscalationPathNodeRepeatV2",
+    "EscalationPathNodeRepeatV3",
     "EscalationPathNodeV2",
     "EscalationPathNodeV2Type",
+    "EscalationPathNodeV3",
+    "EscalationPathNodeV3Type",
     "EscalationPathRepeatConfigV2",
+    "EscalationPathRepeatConfigV3",
     "EscalationPathRetryConfigV2",
+    "EscalationPathRetryConfigV3",
     "EscalationPathRoundRobinConfigV2",
+    "EscalationPathRoundRobinConfigV3",
     "EscalationPathTargetV2",
     "EscalationPathTargetV2ScheduleMode",
     "EscalationPathTargetV2Type",
     "EscalationPathTargetV2Urgency",
+    "EscalationPathTargetV3",
+    "EscalationPathTargetV3InterruptionLevel",
+    "EscalationPathTargetV3ScheduleMode",
+    "EscalationPathTargetV3Type",
     "EscalationPathTargetWithBindingPayloadV2",
     "EscalationPathTargetWithBindingPayloadV2ScheduleMode",
     "EscalationPathTargetWithBindingPayloadV2Type",
     "EscalationPathTargetWithBindingPayloadV2Urgency",
+    "EscalationPathTargetWithBindingPayloadV3",
+    "EscalationPathTargetWithBindingPayloadV3InterruptionLevel",
+    "EscalationPathTargetWithBindingPayloadV3ScheduleMode",
+    "EscalationPathTargetWithBindingPayloadV3Type",
     "EscalationPathTargetWithBindingV2",
     "EscalationPathTargetWithBindingV2ScheduleMode",
     "EscalationPathTargetWithBindingV2Type",
     "EscalationPathTargetWithBindingV2Urgency",
+    "EscalationPathTargetWithBindingV3",
+    "EscalationPathTargetWithBindingV3InterruptionLevel",
+    "EscalationPathTargetWithBindingV3ScheduleMode",
+    "EscalationPathTargetWithBindingV3Type",
     "EscalationPathTemplateNodeIfElsePayloadV2",
+    "EscalationPathTemplateNodeIfElsePayloadV3",
     "EscalationPathTemplateNodeIfElseV2",
+    "EscalationPathTemplateNodeIfElseV3",
     "EscalationPathTemplateNodePayloadV2",
     "EscalationPathTemplateNodePayloadV2Type",
+    "EscalationPathTemplateNodePayloadV3",
+    "EscalationPathTemplateNodePayloadV3Type",
     "EscalationPathTemplateNodeV2",
     "EscalationPathTemplateNodeV2Type",
+    "EscalationPathTemplateNodeV3",
+    "EscalationPathTemplateNodeV3Type",
     "EscalationPathTemplateV2",
+    "EscalationPathTemplateV3",
     "EscalationPathTemplatesCreatePayloadV2",
+    "EscalationPathTemplatesCreatePayloadV3",
     "EscalationPathTemplatesCreateResultV2",
+    "EscalationPathTemplatesCreateResultV3",
     "EscalationPathTemplatesListResultV2",
+    "EscalationPathTemplatesListResultV3",
     "EscalationPathTemplatesShowResultV2",
+    "EscalationPathTemplatesShowResultV3",
     "EscalationPathTemplatesUpdatePayloadV2",
+    "EscalationPathTemplatesUpdatePayloadV3",
     "EscalationPathTemplatesUpdateResultV2",
+    "EscalationPathTemplatesUpdateResultV3",
     "EscalationPathV2",
     "EscalationPathV2Kind",
     "EscalationPathV2ParamBindings",
+    "EscalationPathV3",
+    "EscalationPathV3Kind",
+    "EscalationPathV3ParamBindings",
     "EscalationPathsCreatePayloadV2",
     "EscalationPathsCreatePayloadV2Kind",
     "EscalationPathsCreatePayloadV2ParamBindings",
+    "EscalationPathsCreatePayloadV3",
+    "EscalationPathsCreatePayloadV3Kind",
+    "EscalationPathsCreatePayloadV3ParamBindings",
     "EscalationPathsCreateResultV2",
+    "EscalationPathsCreateResultV3",
     "EscalationPathsListResultV2",
+    "EscalationPathsListResultV3",
     "EscalationPathsShowResultV2",
+    "EscalationPathsShowResultV3",
     "EscalationPathsUpdatePayloadV2",
     "EscalationPathsUpdatePayloadV2Kind",
     "EscalationPathsUpdatePayloadV2ParamBindings",
+    "EscalationPathsUpdatePayloadV3",
+    "EscalationPathsUpdatePayloadV3Kind",
+    "EscalationPathsUpdatePayloadV3ParamBindings",
     "EscalationPathsUpdateResultV2",
+    "EscalationPathsUpdateResultV3",
     "EscalationPriorityV2",
     "EscalationRespondSnoozeDetailsPayloadV2",
+    "EscalationUrgencySlimV3",
     "EscalationUserResponseOptionsV2",
     "EscalationUserResponseOptionsV2AvailableActionsItem",
     "EscalationV2",
     "EscalationV2Status",
+    "EscalationV3",
+    "EscalationV3Status",
     "EscalationWithStatusChangeV2",
     "EscalationWithStatusChangeV2NewStatus",
     "EscalationWithStatusChangeV2PreviousStatus",
+    "EscalationWithStatusChangeV3",
+    "EscalationWithStatusChangeV3NewStatus",
+    "EscalationWithStatusChangeV3PreviousStatus",
     "EscalationsCheckEscalationPermissionsPayloadV2",
+    "EscalationsCheckEscalationPermissionsPayloadV3",
     "EscalationsCheckEscalationPermissionsResultV2",
+    "EscalationsCheckEscalationPermissionsResultV3",
     "EscalationsCreatePayloadV2",
+    "EscalationsCreatePayloadV3",
     "EscalationsCreateResultV2",
+    "EscalationsCreateResultV3",
     "EscalationsListResultV2",
+    "EscalationsListResultV3",
     "EscalationsReassignEscalationPayloadV2",
+    "EscalationsReassignEscalationPayloadV3",
     "EscalationsReassignEscalationResultV2",
+    "EscalationsReassignEscalationResultV3",
     "EscalationsRespondEscalationPayloadV2",
     "EscalationsRespondEscalationPayloadV2Response",
+    "EscalationsRespondEscalationPayloadV3",
+    "EscalationsRespondEscalationPayloadV3Response",
     "EscalationsShowResultV2",
+    "EscalationsShowResultV3",
     "EscalationsV2ListAlert",
     "EscalationsV2ListCreatedAt",
     "EscalationsV2ListEscalationPath",
@@ -4657,6 +5038,14 @@ __all__ = (
     "EscalationsV2ListIncident",
     "EscalationsV2ListStatus",
     "EscalationsV2ListUpdatedAt",
+    "EscalationsV3ListAlert",
+    "EscalationsV3ListCreatedAt",
+    "EscalationsV3ListEscalationPath",
+    "EscalationsV3ListIdempotencyKey",
+    "EscalationsV3ListIncident",
+    "EscalationsV3ListStatus",
+    "EscalationsV3ListUpdatedAt",
+    "EscalationsV3ListUrgency",
     "ExpressionBranchPayloadV2",
     "ExpressionBranchPayloadV3",
     "ExpressionBranchV2",
@@ -5350,8 +5739,12 @@ __all__ = (
     "WebhooksPrivateAlertResolvedV1ResponseBodyEventType",
     "WebhooksPrivateEscalationCreatedV1ResponseBody",
     "WebhooksPrivateEscalationCreatedV1ResponseBodyEventType",
+    "WebhooksPrivateEscalationCreatedV2ResponseBody",
+    "WebhooksPrivateEscalationCreatedV2ResponseBodyEventType",
     "WebhooksPrivateEscalationStatusUpdatedV1ResponseBody",
     "WebhooksPrivateEscalationStatusUpdatedV1ResponseBodyEventType",
+    "WebhooksPrivateEscalationStatusUpdatedV2ResponseBody",
+    "WebhooksPrivateEscalationStatusUpdatedV2ResponseBodyEventType",
     "WebhooksPrivateIncidentActionCreatedV1ResponseBody",
     "WebhooksPrivateIncidentActionCreatedV1ResponseBodyEventType",
     "WebhooksPrivateIncidentActionUpdatedV1ResponseBody",
@@ -5380,8 +5773,12 @@ __all__ = (
     "WebhooksPublicAlertResolvedV1ResponseBodyEventType",
     "WebhooksPublicEscalationCreatedV1ResponseBody",
     "WebhooksPublicEscalationCreatedV1ResponseBodyEventType",
+    "WebhooksPublicEscalationCreatedV2ResponseBody",
+    "WebhooksPublicEscalationCreatedV2ResponseBodyEventType",
     "WebhooksPublicEscalationStatusUpdatedV1ResponseBody",
     "WebhooksPublicEscalationStatusUpdatedV1ResponseBodyEventType",
+    "WebhooksPublicEscalationStatusUpdatedV2ResponseBody",
+    "WebhooksPublicEscalationStatusUpdatedV2ResponseBodyEventType",
     "WebhooksPublicIncidentActionCreatedV1ResponseBody",
     "WebhooksPublicIncidentActionCreatedV1ResponseBodyEventType",
     "WebhooksPublicIncidentActionUpdatedV1ResponseBody",
@@ -5413,8 +5810,11 @@ __all__ = (
     "WebhooksStatusPageIncidentUpdateSharedV1ResponseBody",
     "WebhooksStatusPageIncidentUpdateSharedV1ResponseBodyEventType",
     "WeekdayIntervalConfigV2",
+    "WeekdayIntervalConfigV3",
     "WeekdayIntervalV2",
     "WeekdayIntervalV2Weekday",
+    "WeekdayIntervalV3",
+    "WeekdayIntervalV3Weekday",
     "WorkflowActorV2",
     "WorkflowDelayV2",
     "WorkflowFormFieldPayloadV2",

@@ -11,13 +11,14 @@ T = TypeVar("T", bound="EscalationPriorityV2")
 
 @_attrs_define(kw_only=True)
 class EscalationPriorityV2:
-    """The escalation urgency this escalation pages with. This used to be the alert priority.
+    """Deprecated: use urgency in Escalations V3 or the _v2 escalation webhooks. The escalation urgency this escalation
+    pages with. This used to be the alert priority.
 
-    Example:
-        {'name': 'High'}
+        Example:
+            {'name': 'High'}
 
-    Attributes:
-        name (str): The name of the escalation urgency this escalation pages with Example: High.
+        Attributes:
+            name (str): The name of the escalation urgency this escalation pages with Example: High.
     """
 
     name: str
