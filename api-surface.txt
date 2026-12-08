@@ -8795,6 +8795,7 @@ model AlertRuleEscalateActionV3.additional_properties
 model AlertRuleEscalateActionV3.auto_cancel
 model AlertRuleEscalateActionV3.escalation_paths
 model AlertRuleEscalateActionV3.grace_period_seconds
+model AlertRuleEscalateActionV3.is_private
 model AlertRuleEscalateActionV3.mode
 model AlertRuleEscalateActionV3.urgency
 model AlertRuleEscalateActionV3.users

@@ -150,26 +150,26 @@ def sync_detailed(
             {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel':
             True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value':
+            'grace_period_seconds': 120, 'is_private': False, 'mode': 'on_each_new_alert', 'urgency':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
+            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users': {'array_value':
             [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
-            'reference': 'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams':
+            {'channel_visibility': 'public', 'channels': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams': {'channel_visibility':
+            'incident.severity'}}, 'mode': 'per_alert'}, 'post_slack': {'channel_visibility':
             'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'mode': 'per_alert'}, 'post_slack': {'channel_visibility': 'public', 'channels':
-            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
-            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'type':
-            'escalate'}], 'branches': [{'actions': [{'create_incident': {'auto_decline': False,
-            'incident_template': {'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
+            'mode': 'per_alert'}, 'type': 'escalate'}], 'branches': [{'actions': [{'create_incident':
+            {'auto_decline': False, 'incident_template': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
+            'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
             {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
             {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'grace_period_seconds': 120,
-            'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'is_private': False, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
             'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}},
             'id': 'page-team', 'post_microsoft_teams': {'channel_visibility': 'public', 'channels':
@@ -249,26 +249,26 @@ def sync(
             {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel':
             True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value':
+            'grace_period_seconds': 120, 'is_private': False, 'mode': 'on_each_new_alert', 'urgency':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
+            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users': {'array_value':
             [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
-            'reference': 'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams':
+            {'channel_visibility': 'public', 'channels': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams': {'channel_visibility':
+            'incident.severity'}}, 'mode': 'per_alert'}, 'post_slack': {'channel_visibility':
             'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'mode': 'per_alert'}, 'post_slack': {'channel_visibility': 'public', 'channels':
-            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
-            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'type':
-            'escalate'}], 'branches': [{'actions': [{'create_incident': {'auto_decline': False,
-            'incident_template': {'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
+            'mode': 'per_alert'}, 'type': 'escalate'}], 'branches': [{'actions': [{'create_incident':
+            {'auto_decline': False, 'incident_template': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
+            'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
             {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
             {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'grace_period_seconds': 120,
-            'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'is_private': False, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
             'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}},
             'id': 'page-team', 'post_microsoft_teams': {'channel_visibility': 'public', 'channels':
@@ -343,26 +343,26 @@ async def asyncio_detailed(
             {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel':
             True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value':
+            'grace_period_seconds': 120, 'is_private': False, 'mode': 'on_each_new_alert', 'urgency':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
+            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users': {'array_value':
             [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
-            'reference': 'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams':
+            {'channel_visibility': 'public', 'channels': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams': {'channel_visibility':
+            'incident.severity'}}, 'mode': 'per_alert'}, 'post_slack': {'channel_visibility':
             'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'mode': 'per_alert'}, 'post_slack': {'channel_visibility': 'public', 'channels':
-            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
-            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'type':
-            'escalate'}], 'branches': [{'actions': [{'create_incident': {'auto_decline': False,
-            'incident_template': {'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
+            'mode': 'per_alert'}, 'type': 'escalate'}], 'branches': [{'actions': [{'create_incident':
+            {'auto_decline': False, 'incident_template': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
+            'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
             {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
             {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'grace_period_seconds': 120,
-            'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'is_private': False, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
             'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}},
             'id': 'page-team', 'post_microsoft_teams': {'channel_visibility': 'public', 'channels':
@@ -440,26 +440,26 @@ async def asyncio(
             {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel':
             True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value':
+            'grace_period_seconds': 120, 'is_private': False, 'mode': 'on_each_new_alert', 'urgency':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
+            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users': {'array_value':
             [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
-            'reference': 'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams':
+            {'channel_visibility': 'public', 'channels': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'id': 'page-team', 'post_microsoft_teams': {'channel_visibility':
+            'incident.severity'}}, 'mode': 'per_alert'}, 'post_slack': {'channel_visibility':
             'public', 'channels': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'mode': 'per_alert'}, 'post_slack': {'channel_visibility': 'public', 'channels':
-            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
-            {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'mode': 'per_alert'}, 'type':
-            'escalate'}], 'branches': [{'actions': [{'create_incident': {'auto_decline': False,
-            'incident_template': {'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
-            'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
+            'mode': 'per_alert'}, 'type': 'escalate'}], 'branches': [{'actions': [{'create_incident':
+            {'auto_decline': False, 'incident_template': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
+            'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value':
+            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths':
             {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value':
             {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'grace_period_seconds': 120,
-            'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'is_private': False, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
             'incident.severity'}}, 'users': {'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}},
             'id': 'page-team', 'post_microsoft_teams': {'channel_visibility': 'public', 'channels':
