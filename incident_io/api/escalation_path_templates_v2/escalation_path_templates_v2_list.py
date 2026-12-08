@@ -142,8 +142,10 @@ def sync_detailed(
 ) -> Response[ErrorResponse | EscalationPathTemplatesListResultV2]:
     """List Escalation Path Templates V2
 
-     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
-    template branches on escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Leaves out any template that
+    branches on escalation urgency, so a page can hold fewer than <code>page_size</code> results, or
+    none, while <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use
+    <code>GET /v3/escalation_path_templates</code> to see every template.
 
     List active escalation path templates.
 
@@ -183,8 +185,10 @@ def sync(
 ) -> ErrorResponse | EscalationPathTemplatesListResultV2 | None:
     """List Escalation Path Templates V2
 
-     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
-    template branches on escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Leaves out any template that
+    branches on escalation urgency, so a page can hold fewer than <code>page_size</code> results, or
+    none, while <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use
+    <code>GET /v3/escalation_path_templates</code> to see every template.
 
     List active escalation path templates.
 
@@ -219,8 +223,10 @@ async def asyncio_detailed(
 ) -> Response[ErrorResponse | EscalationPathTemplatesListResultV2]:
     """List Escalation Path Templates V2
 
-     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
-    template branches on escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Leaves out any template that
+    branches on escalation urgency, so a page can hold fewer than <code>page_size</code> results, or
+    none, while <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use
+    <code>GET /v3/escalation_path_templates</code> to see every template.
 
     List active escalation path templates.
 
@@ -258,8 +264,10 @@ async def asyncio(
 ) -> ErrorResponse | EscalationPathTemplatesListResultV2 | None:
     """List Escalation Path Templates V2
 
-     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any
-    template branches on escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Leaves out any template that
+    branches on escalation urgency, so a page can hold fewer than <code>page_size</code> results, or
+    none, while <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use
+    <code>GET /v3/escalation_path_templates</code> to see every template.
 
     List active escalation path templates.
 

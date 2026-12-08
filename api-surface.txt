@@ -8771,8 +8771,14 @@ model AlertRuleActionV3.id
 model AlertRuleActionV3.post_microsoft_teams
 model AlertRuleActionV3.post_slack
 model AlertRuleActionV3.type_
+model AlertRuleBlockPayloadV3.additional_properties
+model AlertRuleBlockPayloadV3.branches
+model AlertRuleBlockPayloadV3.enabled
+model AlertRuleBlockPayloadV3.id
+model AlertRuleBlockPayloadV3.message_template
 model AlertRuleBlockV3.additional_properties
 model AlertRuleBlockV3.branches
+model AlertRuleBlockV3.enabled
 model AlertRuleBlockV3.id
 model AlertRuleBlockV3.message_template
 model AlertRuleBranchV3.actions

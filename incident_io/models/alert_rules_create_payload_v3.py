@@ -10,7 +10,7 @@ from ..models.alert_rules_create_payload_v3_kind import AlertRulesCreatePayloadV
 from ..types import UNSET, Unset
 
 if TYPE_CHECKING:
-    from ..models.alert_rule_block_v3 import AlertRuleBlockV3
+    from ..models.alert_rule_block_payload_v3 import AlertRuleBlockPayloadV3
     from ..models.engine_param_binding_payload_v3 import EngineParamBindingPayloadV3
     from ..models.expression_payload_v3 import ExpressionPayloadV3
 
@@ -55,33 +55,34 @@ class AlertRulesCreatePayloadV3:
             'incident.severity'}}], 'subject': 'alert.priority'}]}], 'id': 'production-grafana'}], 'condition_groups':
             [{'conditions': [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}], 'subject':
-            'alert.priority'}]}], 'id': 'production'}], 'id': 'page-owning-team', 'message_template': {'array_value':
-            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}], 'expressions': [{'else_branch': {'result': {'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}, 'label':
-            'Team Slack channel', 'operations': [{'branches': {'branches': [{'condition_groups': [{'conditions':
-            [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}], 'subject':
-            'alert.priority'}]}], 'result': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}],
-            'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}], 'returns': {'array': True, 'type':
-            'IncidentStatus'}}, 'cast': {'returns': {'array': True, 'type': 'IncidentStatus'}}, 'concatenate': {'reference':
-            'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'filter': {'condition_groups': [{'conditions':
-            [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}], 'subject':
-            'alert.priority'}]}]}, 'navigate': {'reference': 'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'},
-            'operation_type': 'navigate', 'parse': {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
-            'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123', 'root_reference': 'incident.status'}],
-            'kind': 'team', 'message_template': {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}],
-            'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'team_id': '01G0J1EXE7AXZ2C93K61WBPYEH'}
+            'alert.priority'}]}], 'id': 'production'}], 'enabled': True, 'id': 'page-owning-team', 'message_template':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}], 'expressions': [{'else_branch': {'result': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}}, 'label': 'Team Slack channel', 'operations': [{'branches': {'branches':
+            [{'condition_groups': [{'conditions': [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}], 'subject': 'alert.priority'}]}], 'result': {'array_value': [{'literal': 'SEV123',
+            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}}],
+            'returns': {'array': True, 'type': 'IncidentStatus'}}, 'cast': {'returns': {'array': True, 'type':
+            'IncidentStatus'}}, 'concatenate': {'reference': 'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'filter':
+            {'condition_groups': [{'conditions': [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}], 'subject': 'alert.priority'}]}]}, 'navigate': {'reference':
+            'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'operation_type': 'navigate', 'parse': {'returns': {'array':
+            True, 'type': 'IncidentStatus'}, 'source': 'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123',
+            'root_reference': 'incident.status'}], 'kind': 'team', 'message_template': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
+            'team_id': '01G0J1EXE7AXZ2C93K61WBPYEH'}
 
     Attributes:
-        blocks (list[AlertRuleBlockV3]): The blocks of rules, in order. Every block runs for an alert. Example:
-            [{'branches': [{'actions': [{'create_incident': {'auto_decline': False, 'incident_template': {'array_value':
-            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}},
-            'escalate': {'auto_cancel': True, 'escalation_paths': {'array_value': [{'literal': 'SEV123', 'reference':
-            'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
+        blocks (list[AlertRuleBlockPayloadV3]): The blocks of rules, in order. Every enabled block runs for an alert.
+            Example: [{'branches': [{'actions': [{'create_incident': {'auto_decline': False, 'incident_template':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}, 'is_private': False, 'membership_teams': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
+            'incident.severity'}}}, 'escalate': {'auto_cancel': True, 'escalation_paths': {'array_value': [{'literal':
+            'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}},
             'grace_period_seconds': 120, 'mode': 'on_each_new_alert', 'urgency': {'array_value': [{'literal': 'SEV123',
             'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}, 'users':
             {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
@@ -109,9 +110,9 @@ class AlertRulesCreatePayloadV3:
             'incident.severity'}}], 'subject': 'alert.priority'}]}], 'id': 'production-grafana'}], 'condition_groups':
             [{'conditions': [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}], 'subject':
-            'alert.priority'}]}], 'id': 'production'}], 'id': 'page-owning-team', 'message_template': {'array_value':
-            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}].
+            'alert.priority'}]}], 'id': 'production'}], 'enabled': True, 'id': 'page-owning-team', 'message_template':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}].
         kind (AlertRulesCreatePayloadV3Kind): Which set to create. Required rules run for every alert. Team rules run
             for the alert's team. Default rules run when no team's rules ran. Example: team.
         expressions (list[ExpressionPayloadV3] | Unset): Expressions the blocks' conditions and actions reference. Omit
@@ -135,7 +136,7 @@ class AlertRulesCreatePayloadV3:
             01G0J1EXE7AXZ2C93K61WBPYEH.
     """
 
-    blocks: list[AlertRuleBlockV3]
+    blocks: list[AlertRuleBlockPayloadV3]
     kind: AlertRulesCreatePayloadV3Kind
     expressions: list[ExpressionPayloadV3] | Unset = UNSET
     message_template: EngineParamBindingPayloadV3 | Unset = UNSET
@@ -182,7 +183,9 @@ class AlertRulesCreatePayloadV3:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.alert_rule_block_v3 import AlertRuleBlockV3
+        from ..models.alert_rule_block_payload_v3 import (
+            AlertRuleBlockPayloadV3,
+        )
         from ..models.engine_param_binding_payload_v3 import (
             EngineParamBindingPayloadV3,
         )
@@ -192,7 +195,7 @@ class AlertRulesCreatePayloadV3:
         blocks = []
         _blocks = d.pop("blocks")
         for blocks_item_data in _blocks:
-            blocks_item = AlertRuleBlockV3.from_dict(blocks_item_data)
+            blocks_item = AlertRuleBlockPayloadV3.from_dict(blocks_item_data)
 
             blocks.append(blocks_item)
 

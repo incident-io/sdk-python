@@ -54,9 +54,9 @@ class AlertRuleBlockV3:
             'incident.severity'}}], 'subject': 'alert.priority'}]}], 'id': 'production-grafana'}], 'condition_groups':
             [{'conditions': [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}], 'subject':
-            'alert.priority'}]}], 'id': 'production'}], 'id': 'page-owning-team', 'message_template': {'array_value':
-            [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference':
-            'incident.severity'}}}
+            'alert.priority'}]}], 'id': 'production'}], 'enabled': True, 'id': 'page-owning-team', 'message_template':
+            {'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}}
 
     Attributes:
         branches (list[AlertRuleBranchV3]): One or two branches: an if branch, and optionally an else branch with no
@@ -94,6 +94,7 @@ class AlertRuleBlockV3:
             [{'conditions': [{'operation': 'one_of', 'param_bindings': [{'array_value': [{'literal': 'SEV123', 'reference':
             'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}], 'subject':
             'alert.priority'}]}], 'id': 'production'}].
+        enabled (bool): Whether the block runs. A disabled block is kept, but never matches an alert. Example: True.
         id (str): Identifier for this block, unique within the set. Choose a readable key and send the same one on every
             update, so the block keeps its identity. Example: page-owning-team.
         message_template (EngineParamBindingPayloadV3 | Unset):  Example: {'array_value': [{'literal': 'SEV123',
@@ -101,6 +102,7 @@ class AlertRuleBlockV3:
     """
 
     branches: list[AlertRuleBranchV3]
+    enabled: bool
     id: str
     message_template: EngineParamBindingPayloadV3 | Unset = UNSET
     additional_properties: dict[str, Any] = _attrs_field(init=False, factory=dict)
@@ -110,6 +112,8 @@ class AlertRuleBlockV3:
         for branches_item_data in self.branches:
             branches_item = branches_item_data.to_dict()
             branches.append(branches_item)
+
+        enabled = self.enabled
 
         id = self.id
 
@@ -122,6 +126,7 @@ class AlertRuleBlockV3:
         field_dict.update(
             {
                 "branches": branches,
+                "enabled": enabled,
                 "id": id,
             }
         )
@@ -145,6 +150,8 @@ class AlertRuleBlockV3:
 
             branches.append(branches_item)
 
+        enabled = d.pop("enabled")
+
         id = d.pop("id")
 
         _message_template = d.pop("message_template", UNSET)
@@ -156,6 +163,7 @@ class AlertRuleBlockV3:
 
         alert_rule_block_v3 = cls(
             branches=branches,
+            enabled=enabled,
             id=id,
             message_template=message_template,
         )

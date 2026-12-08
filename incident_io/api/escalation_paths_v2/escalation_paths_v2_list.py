@@ -136,8 +136,10 @@ def sync_detailed(
 ) -> Response[ErrorResponse | EscalationPathsListResultV2]:
     """List Escalation Paths V2
 
-     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on
-    escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Leaves out any path that branches on
+    escalation urgency, so a page can hold fewer than <code>page_size</code> results, or none, while
+    <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use <code>GET
+    /v3/escalation_paths</code> to see every path.
 
     List all escalation paths in your account.
 
@@ -178,8 +180,10 @@ def sync(
 ) -> ErrorResponse | EscalationPathsListResultV2 | None:
     """List Escalation Paths V2
 
-     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on
-    escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Leaves out any path that branches on
+    escalation urgency, so a page can hold fewer than <code>page_size</code> results, or none, while
+    <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use <code>GET
+    /v3/escalation_paths</code> to see every path.
 
     List all escalation paths in your account.
 
@@ -215,8 +219,10 @@ async def asyncio_detailed(
 ) -> Response[ErrorResponse | EscalationPathsListResultV2]:
     """List Escalation Paths V2
 
-     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on
-    escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Leaves out any path that branches on
+    escalation urgency, so a page can hold fewer than <code>page_size</code> results, or none, while
+    <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use <code>GET
+    /v3/escalation_paths</code> to see every path.
 
     List all escalation paths in your account.
 
@@ -255,8 +261,10 @@ async def asyncio(
 ) -> ErrorResponse | EscalationPathsListResultV2 | None:
     """List Escalation Paths V2
 
-     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on
-    escalation urgency.
+     Deprecated: use <code>GET /v3/escalation_paths</code> instead. Leaves out any path that branches on
+    escalation urgency, so a page can hold fewer than <code>page_size</code> results, or none, while
+    <code>after</code> is still set. Keep paging until <code>after</code> is empty. Use <code>GET
+    /v3/escalation_paths</code> to see every path.
 
     List all escalation paths in your account.
 

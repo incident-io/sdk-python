@@ -249,6 +249,7 @@ from .alert_routes_update_result_v2 import AlertRoutesUpdateResultV2
 from .alert_routes_update_result_v3 import AlertRoutesUpdateResultV3
 from .alert_rule_action_v3 import AlertRuleActionV3
 from .alert_rule_action_v3_type import AlertRuleActionV3Type
+from .alert_rule_block_payload_v3 import AlertRuleBlockPayloadV3
 from .alert_rule_block_v3 import AlertRuleBlockV3
 from .alert_rule_branch_v3 import AlertRuleBranchV3
 from .alert_rule_create_incident_action_v3 import AlertRuleCreateIncidentActionV3
@@ -3907,6 +3908,7 @@ __all__ = (
     "AlertRoutesUpdateResultV3",
     "AlertRuleActionV3",
     "AlertRuleActionV3Type",
+    "AlertRuleBlockPayloadV3",
     "AlertRuleBlockV3",
     "AlertRuleBranchV3",
     "AlertRuleCreateIncidentActionV3",
