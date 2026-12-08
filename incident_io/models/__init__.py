@@ -1494,6 +1494,9 @@ from .audit_logs_status_page_created_v1 import AuditLogsStatusPageCreatedV1
 from .audit_logs_status_page_created_v2 import AuditLogsStatusPageCreatedV2
 from .audit_logs_status_page_deleted_v1 import AuditLogsStatusPageDeletedV1
 from .audit_logs_status_page_deleted_v2 import AuditLogsStatusPageDeletedV2
+from .audit_logs_status_page_guidance_config_updated_v1 import (
+    AuditLogsStatusPageGuidanceConfigUpdatedV1,
+)
 from .audit_logs_status_page_incident_update_approval_bypassed_v1 import (
     AuditLogsStatusPageIncidentUpdateApprovalBypassedV1,
 )
@@ -4520,6 +4523,7 @@ __all__ = (
     "AuditLogsStatusPageCreatedV2",
     "AuditLogsStatusPageDeletedV1",
     "AuditLogsStatusPageDeletedV2",
+    "AuditLogsStatusPageGuidanceConfigUpdatedV1",
     "AuditLogsStatusPageIncidentUpdateApprovalBypassedV1",
     "AuditLogsStatusPageIncidentUpdateApprovalRequestedV1",
     "AuditLogsStatusPageIncidentUpdateApprovalRevokedV1",
