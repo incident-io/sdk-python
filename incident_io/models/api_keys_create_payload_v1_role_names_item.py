@@ -35,6 +35,7 @@ class APIKeysCreatePayloadV1RoleNamesItem(StrEnum):
     POLICY_FINDINGS_MANAGE = "policy_findings_manage"
     POSTMORTEMS_MANAGE = "postmortems_manage"
     POST_INCIDENT_FLOW_OPT_OUT = "post_incident_flow_opt_out"
+    POST_INCIDENT_TASKS_EDITOR = "post_incident_tasks_editor"
     PRIVATE_ESCALATION_WORKFLOWS_EDITOR = "private_escalation_workflows_editor"
     PRIVATE_POLICIES_EDITOR = "private_policies_editor"
     PRIVATE_WORKFLOWS_EDITOR = "private_workflows_editor"
