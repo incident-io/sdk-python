@@ -21,6 +21,7 @@ class AuditLogTargetV2Type(StrEnum):
     CATALOG_TYPE = "catalog_type"
     CODE_REPOSITORY = "code_repository"
     CONNECTOR_CONFIG = "connector_config"
+    CREDIT_TERMS_ACCEPTANCE = "credit_terms_acceptance"
     CUSTOM_FIELD = "custom_field"
     DEBRIEF_INVITE_RULE = "debrief_invite_rule"
     ESCALATION = "escalation"

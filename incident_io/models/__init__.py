@@ -482,6 +482,9 @@ from .audit_log_catalog_attribute_updated_metadata_v2v2 import (
 from .audit_log_code_repository_accessed_metadata_v2 import (
     AuditLogCodeRepositoryAccessedMetadataV2,
 )
+from .audit_log_credit_terms_accepted_metadata_v2 import (
+    AuditLogCreditTermsAcceptedMetadataV2,
+)
 from .audit_log_email_otp_login_setting_updated_metadata_v2 import (
     AuditLogEmailOtpLoginSettingUpdatedMetadataV2,
 )
@@ -838,6 +841,7 @@ from .audit_logs_connector_config_token_generated_v2 import (
 )
 from .audit_logs_connector_config_updated_v1 import AuditLogsConnectorConfigUpdatedV1
 from .audit_logs_connector_config_updated_v2 import AuditLogsConnectorConfigUpdatedV2
+from .audit_logs_credit_terms_accepted_v1 import AuditLogsCreditTermsAcceptedV1
 from .audit_logs_custom_field_created_v1 import AuditLogsCustomFieldCreatedV1
 from .audit_logs_custom_field_created_v2 import AuditLogsCustomFieldCreatedV2
 from .audit_logs_custom_field_deleted_v1 import AuditLogsCustomFieldDeletedV1
@@ -4048,6 +4052,7 @@ __all__ = (
     "AuditLogCatalogAttributeUpdatedMetadataV2",
     "AuditLogCatalogAttributeUpdatedMetadataV2V2",
     "AuditLogCodeRepositoryAccessedMetadataV2",
+    "AuditLogCreditTermsAcceptedMetadataV2",
     "AuditLogEmailOtpLoginSettingUpdatedMetadataV2",
     "AuditLogEntryContextV2",
     "AuditLogExtensionConnectorCalledMetadataV2",
@@ -4208,6 +4213,7 @@ __all__ = (
     "AuditLogsConnectorConfigTokenGeneratedV2",
     "AuditLogsConnectorConfigUpdatedV1",
     "AuditLogsConnectorConfigUpdatedV2",
+    "AuditLogsCreditTermsAcceptedV1",
     "AuditLogsCustomFieldCreatedV1",
     "AuditLogsCustomFieldCreatedV2",
     "AuditLogsCustomFieldDeletedV1",
