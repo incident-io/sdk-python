@@ -534,6 +534,9 @@ from .audit_log_ip_allowlist_updated_metadata_v2 import (
 from .audit_log_microsoft_entra_tenant_linked_metadata_v2 import (
     AuditLogMicrosoftEntraTenantLinkedMetadataV2,
 )
+from .audit_log_microsoft_entra_tenant_unlinked_metadata_v2 import (
+    AuditLogMicrosoftEntraTenantUnlinkedMetadataV2,
+)
 from .audit_log_mobile_intune_enabled_setting_updated_metadata_v2 import (
     AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2,
 )
@@ -1132,6 +1135,9 @@ from .audit_logs_microsoft_entra_tenant_linked_v1 import (
 )
 from .audit_logs_microsoft_entra_tenant_linked_v2 import (
     AuditLogsMicrosoftEntraTenantLinkedV2,
+)
+from .audit_logs_microsoft_entra_tenant_unlinked_v1 import (
+    AuditLogsMicrosoftEntraTenantUnlinkedV1,
 )
 from .audit_logs_mobile_intune_enabled_setting_updated_v1 import (
     AuditLogsMobileIntuneEnabledSettingUpdatedV1,
@@ -4059,6 +4065,7 @@ __all__ = (
     "AuditLogInvestigationConfigUpdatedMetadataV2",
     "AuditLogInvestigationTriggerMetadataV2",
     "AuditLogMicrosoftEntraTenantLinkedMetadataV2",
+    "AuditLogMicrosoftEntraTenantUnlinkedMetadataV2",
     "AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2",
     "AuditLogMobileKeyArchivedMetadataV2",
     "AuditLogMobileKeyCreatedMetadataV2",
@@ -4352,6 +4359,7 @@ __all__ = (
     "AuditLogsMaintenanceWindowUpdatedV2",
     "AuditLogsMicrosoftEntraTenantLinkedV1",
     "AuditLogsMicrosoftEntraTenantLinkedV2",
+    "AuditLogsMicrosoftEntraTenantUnlinkedV1",
     "AuditLogsMobileIntuneEnabledSettingUpdatedV1",
     "AuditLogsMobileIntuneEnabledSettingUpdatedV2",
     "AuditLogsMobileKeyArchivedV1",
