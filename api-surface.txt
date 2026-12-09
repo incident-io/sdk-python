@@ -16888,6 +16888,11 @@ model WorkflowActorV2.name
 model WorkflowDelayV2.additional_properties
 model WorkflowDelayV2.conditions_apply_over_delay
 model WorkflowDelayV2.for_seconds
+model WorkflowFailureNotificationConfigV2.additional_properties
+model WorkflowFailureNotificationConfigV2.chat_channel_ids
+model WorkflowFailureNotificationConfigV2.email_addresses
+model WorkflowFailureNotificationConfigV2.notify_admins_and_owners
+model WorkflowFailureNotificationConfigV2.use_organization_defaults
 model WorkflowFormFieldPayloadV2.additional_properties
 model WorkflowFormFieldPayloadV2.array
 model WorkflowFormFieldPayloadV2.description
@@ -16968,6 +16973,7 @@ model WorkflowV2.condition_groups
 model WorkflowV2.continue_on_step_error
 model WorkflowV2.delay
 model WorkflowV2.expressions
+model WorkflowV2.failure_notification_config
 model WorkflowV2.folder
 model WorkflowV2.form_fields
 model WorkflowV2.id
@@ -16992,6 +16998,7 @@ model WorkflowsCreateWorkflowPayloadV2.condition_groups
 model WorkflowsCreateWorkflowPayloadV2.continue_on_step_error
 model WorkflowsCreateWorkflowPayloadV2.delay
 model WorkflowsCreateWorkflowPayloadV2.expressions
+model WorkflowsCreateWorkflowPayloadV2.failure_notification_config
 model WorkflowsCreateWorkflowPayloadV2.folder
 model WorkflowsCreateWorkflowPayloadV2.form_fields
 model WorkflowsCreateWorkflowPayloadV2.include_private_escalations
@@ -17022,6 +17029,7 @@ model WorkflowsUpdateWorkflowPayloadV2.condition_groups
 model WorkflowsUpdateWorkflowPayloadV2.continue_on_step_error
 model WorkflowsUpdateWorkflowPayloadV2.delay
 model WorkflowsUpdateWorkflowPayloadV2.expressions
+model WorkflowsUpdateWorkflowPayloadV2.failure_notification_config
 model WorkflowsUpdateWorkflowPayloadV2.folder
 model WorkflowsUpdateWorkflowPayloadV2.form_fields
 model WorkflowsUpdateWorkflowPayloadV2.include_private_escalations

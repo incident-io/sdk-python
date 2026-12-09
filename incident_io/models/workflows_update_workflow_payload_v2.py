@@ -28,6 +28,9 @@ if TYPE_CHECKING:
     from ..models.expression_payload_v2 import ExpressionPayloadV2
     from ..models.step_config_payload_v2 import StepConfigPayloadV2
     from ..models.workflow_delay_v2 import WorkflowDelayV2
+    from ..models.workflow_failure_notification_config_v2 import (
+        WorkflowFailureNotificationConfigV2,
+    )
     from ..models.workflow_form_field_payload_v2 import WorkflowFormFieldPayloadV2
     from ..models.workflows_update_workflow_payload_v2_annotations import (
         WorkflowsUpdateWorkflowPayloadV2Annotations,
@@ -59,15 +62,17 @@ class WorkflowsUpdateWorkflowPayloadV2:
             'incident.severity'}}], 'subject': 'incident.severity'}]}]}, 'navigate': {'reference':
             'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'operation_type': 'navigate', 'parse': {'returns': {'array':
             True, 'type': 'IncidentStatus'}, 'source': 'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123',
-            'root_reference': 'incident.status'}], 'folder': 'My folder 01', 'form_fields': [{'array': True, 'description':
-            'The customer affected by this incident', 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer',
-            'required': True, 'title': 'Affected customer', 'type': 'User'}], 'include_private_escalations': True,
-            'include_private_incidents': True, 'name': 'My little workflow', 'once_for': ['incident.url'],
-            'owning_team_ids': ['01G0J1EXE7AXZ2C93K61WBPYEH'], 'private_incident_scope': 'owning_teams',
-            'runs_on_incident_modes': ['standard', 'test', 'retrospective'], 'runs_on_incidents': 'newly_created',
-            'shortform': 'page-the-ceo', 'skip_step_upgrades': False, 'state': 'active', 'steps': [{'for_each': 'abc123',
-            'id': 'abc123', 'name': 'pagerduty.escalate', 'param_bindings': [{'array_value': [{'literal': 'SEV123',
-            'reference': 'incident.severity'}], 'value': {'literal': 'SEV123', 'reference': 'incident.severity'}}]}]}
+            'root_reference': 'incident.status'}], 'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'],
+            'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True, 'use_organization_defaults': False},
+            'folder': 'My folder 01', 'form_fields': [{'array': True, 'description': 'The customer affected by this
+            incident', 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title': 'Affected
+            customer', 'type': 'User'}], 'include_private_escalations': True, 'include_private_incidents': True, 'name': 'My
+            little workflow', 'once_for': ['incident.url'], 'owning_team_ids': ['01G0J1EXE7AXZ2C93K61WBPYEH'],
+            'private_incident_scope': 'owning_teams', 'runs_on_incident_modes': ['standard', 'test', 'retrospective'],
+            'runs_on_incidents': 'newly_created', 'shortform': 'page-the-ceo', 'skip_step_upgrades': False, 'state':
+            'active', 'steps': [{'for_each': 'abc123', 'id': 'abc123', 'name': 'pagerduty.escalate', 'param_bindings':
+            [{'array_value': [{'literal': 'SEV123', 'reference': 'incident.severity'}], 'value': {'literal': 'SEV123',
+            'reference': 'incident.severity'}}]}]}
 
     Attributes:
         condition_groups (list[ConditionGroupPayloadV2]): Conditions that apply to the workflow trigger Example:
@@ -107,6 +112,9 @@ class WorkflowsUpdateWorkflowPayloadV2:
             asks for confirmation in the incident channel first. Defaults to `run_automatically` on create. If omitted on
             update, the workflow keeps its current mode. Example: confirm_before_running.
         delay (WorkflowDelayV2 | Unset):  Example: {'conditions_apply_over_delay': False, 'for_seconds': 60}.
+        failure_notification_config (WorkflowFailureNotificationConfigV2 | Unset):  Example: {'chat_channel_ids':
+            ['C02AW36C1M5'], 'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True,
+            'use_organization_defaults': False}.
         folder (str | Unset): Folder to display the workflow in Example: My folder 01.
         form_fields (list[WorkflowFormFieldPayloadV2] | Unset): User-configured form fields available in the workflow
             scope. Allowed on manually-triggered workflows, and on workflows with an `auto_run_mode` of
@@ -142,6 +150,7 @@ class WorkflowsUpdateWorkflowPayloadV2:
     annotations: WorkflowsUpdateWorkflowPayloadV2Annotations | Unset = UNSET
     auto_run_mode: WorkflowsUpdateWorkflowPayloadV2AutoRunMode | Unset = UNSET
     delay: WorkflowDelayV2 | Unset = UNSET
+    failure_notification_config: WorkflowFailureNotificationConfigV2 | Unset = UNSET
     folder: str | Unset = UNSET
     form_fields: list[WorkflowFormFieldPayloadV2] | Unset = UNSET
     include_private_escalations: bool | Unset = UNSET
@@ -196,6 +205,10 @@ class WorkflowsUpdateWorkflowPayloadV2:
         if not isinstance(self.delay, Unset):
             delay = self.delay.to_dict()
 
+        failure_notification_config: dict[str, Any] | Unset = UNSET
+        if not isinstance(self.failure_notification_config, Unset):
+            failure_notification_config = self.failure_notification_config.to_dict()
+
         folder = self.folder
 
         form_fields: list[dict[str, Any]] | Unset = UNSET
@@ -245,6 +258,8 @@ class WorkflowsUpdateWorkflowPayloadV2:
             field_dict["auto_run_mode"] = auto_run_mode
         if delay is not UNSET:
             field_dict["delay"] = delay
+        if failure_notification_config is not UNSET:
+            field_dict["failure_notification_config"] = failure_notification_config
         if folder is not UNSET:
             field_dict["folder"] = folder
         if form_fields is not UNSET:
@@ -274,6 +289,9 @@ class WorkflowsUpdateWorkflowPayloadV2:
         from ..models.expression_payload_v2 import ExpressionPayloadV2
         from ..models.step_config_payload_v2 import StepConfigPayloadV2
         from ..models.workflow_delay_v2 import WorkflowDelayV2
+        from ..models.workflow_failure_notification_config_v2 import (
+            WorkflowFailureNotificationConfigV2,
+        )
         from ..models.workflow_form_field_payload_v2 import (
             WorkflowFormFieldPayloadV2,
         )
@@ -349,6 +367,15 @@ class WorkflowsUpdateWorkflowPayloadV2:
         else:
             delay = WorkflowDelayV2.from_dict(_delay)
 
+        _failure_notification_config = d.pop("failure_notification_config", UNSET)
+        failure_notification_config: WorkflowFailureNotificationConfigV2 | Unset
+        if isinstance(_failure_notification_config, Unset):
+            failure_notification_config = UNSET
+        else:
+            failure_notification_config = WorkflowFailureNotificationConfigV2.from_dict(
+                _failure_notification_config
+            )
+
         folder = d.pop("folder", UNSET)
 
         _form_fields = d.pop("form_fields", UNSET)
@@ -404,6 +431,7 @@ class WorkflowsUpdateWorkflowPayloadV2:
             annotations=annotations,
             auto_run_mode=auto_run_mode,
             delay=delay,
+            failure_notification_config=failure_notification_config,
             folder=folder,
             form_fields=form_fields,
             include_private_escalations=include_private_escalations,

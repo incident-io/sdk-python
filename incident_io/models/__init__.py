@@ -3656,6 +3656,7 @@ from .weekday_interval_v3 import WeekdayIntervalV3
 from .weekday_interval_v3_weekday import WeekdayIntervalV3Weekday
 from .workflow_actor_v2 import WorkflowActorV2
 from .workflow_delay_v2 import WorkflowDelayV2
+from .workflow_failure_notification_config_v2 import WorkflowFailureNotificationConfigV2
 from .workflow_form_field_payload_v2 import WorkflowFormFieldPayloadV2
 from .workflow_form_field_v2 import WorkflowFormFieldV2
 from .workflow_run_slim_v2 import WorkflowRunSlimV2
@@ -5831,6 +5832,7 @@ __all__ = (
     "WeekdayIntervalV3Weekday",
     "WorkflowActorV2",
     "WorkflowDelayV2",
+    "WorkflowFailureNotificationConfigV2",
     "WorkflowFormFieldPayloadV2",
     "WorkflowFormFieldV2",
     "WorkflowRunSlimV2",

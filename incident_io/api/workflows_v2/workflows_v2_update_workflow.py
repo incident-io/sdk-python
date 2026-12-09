@@ -169,8 +169,10 @@ def sync_detailed(
             'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'operation_type': 'navigate', 'parse':
             {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123', 'root_reference':
-            'incident.status'}], 'folder': 'My folder 01', 'form_fields': [{'array': True,
-            'description': 'The customer affected by this incident', 'id':
+            'incident.status'}], 'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'],
+            'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True,
+            'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields': [{'array':
+            True, 'description': 'The customer affected by this incident', 'id':
             '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title':
             'Affected customer', 'type': 'User'}], 'include_private_escalations': True,
             'include_private_incidents': True, 'name': 'My little workflow', 'once_for':
@@ -238,8 +240,10 @@ def sync(
             'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'operation_type': 'navigate', 'parse':
             {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123', 'root_reference':
-            'incident.status'}], 'folder': 'My folder 01', 'form_fields': [{'array': True,
-            'description': 'The customer affected by this incident', 'id':
+            'incident.status'}], 'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'],
+            'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True,
+            'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields': [{'array':
+            True, 'description': 'The customer affected by this incident', 'id':
             '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title':
             'Affected customer', 'type': 'User'}], 'include_private_escalations': True,
             'include_private_incidents': True, 'name': 'My little workflow', 'once_for':
@@ -302,8 +306,10 @@ async def asyncio_detailed(
             'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'operation_type': 'navigate', 'parse':
             {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123', 'root_reference':
-            'incident.status'}], 'folder': 'My folder 01', 'form_fields': [{'array': True,
-            'description': 'The customer affected by this incident', 'id':
+            'incident.status'}], 'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'],
+            'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True,
+            'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields': [{'array':
+            True, 'description': 'The customer affected by this incident', 'id':
             '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title':
             'Affected customer', 'type': 'User'}], 'include_private_escalations': True,
             'include_private_incidents': True, 'name': 'My little workflow', 'once_for':
@@ -369,8 +375,10 @@ async def asyncio(
             'catalog_attribute["01FCNDV6P870EA6S7TK1DSYD5H"]'}, 'operation_type': 'navigate', 'parse':
             {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}}], 'reference': 'abc123', 'root_reference':
-            'incident.status'}], 'folder': 'My folder 01', 'form_fields': [{'array': True,
-            'description': 'The customer affected by this incident', 'id':
+            'incident.status'}], 'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'],
+            'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True,
+            'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields': [{'array':
+            True, 'description': 'The customer affected by this incident', 'id':
             '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title':
             'Affected customer', 'type': 'User'}], 'include_private_escalations': True,
             'include_private_incidents': True, 'name': 'My little workflow', 'once_for':

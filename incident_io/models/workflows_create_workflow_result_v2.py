@@ -43,11 +43,13 @@ class WorkflowsCreateWorkflowResultV2:
             'incident.severity'}}]}]}, 'navigate': {'reference': '1235', 'reference_label': 'Teams'}, 'operation_type':
             'navigate', 'parse': {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}, 'returns': {'array': True, 'type': 'IncidentStatus'}}], 'reference':
-            'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}], 'folder':
-            'My folder 01', 'form_fields': [{'array': True, 'description': 'The customer affected by this incident', 'id':
-            '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title': 'Affected customer',
-            'type': 'User'}], 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'include_private_escalations': True,
-            'include_private_incidents': True, 'name': 'My little workflow', 'once_for': [{'array': False, 'key':
+            'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}],
+            'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'], 'email_addresses': ['ops@example.com'],
+            'notify_admins_and_owners': True, 'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields':
+            [{'array': True, 'description': 'The customer affected by this incident', 'id': '01FCNDV6P870EA6S7TK1DSYDG0',
+            'key': 'affected_customer', 'required': True, 'title': 'Affected customer', 'type': 'User'}], 'id':
+            '01FCNDV6P870EA6S7TK1DSYDG0', 'include_private_escalations': True, 'include_private_incidents': True, 'name':
+            'My little workflow', 'once_for': [{'array': False, 'key':
             'incident.custom_field["01FCNDV6P870EA6S7TK1DSYDG0"]', 'label': 'Incident -> Affected Team', 'type':
             'IncidentSeverity'}], 'owning_team_ids': ['01G0J1EXE7AXZ2C93K61WBPYEH'], 'private_incident_scope':
             'owning_teams', 'runs_from': '2021-08-17T13:28:57.801578Z', 'runs_on_incident_modes': ['standard', 'test',
@@ -83,11 +85,13 @@ class WorkflowsCreateWorkflowResultV2:
             'incident.severity'}}]}]}, 'navigate': {'reference': '1235', 'reference_label': 'Teams'}, 'operation_type':
             'navigate', 'parse': {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}, 'returns': {'array': True, 'type': 'IncidentStatus'}}], 'reference':
-            'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}], 'folder':
-            'My folder 01', 'form_fields': [{'array': True, 'description': 'The customer affected by this incident', 'id':
-            '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title': 'Affected customer',
-            'type': 'User'}], 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'include_private_escalations': True,
-            'include_private_incidents': True, 'name': 'My little workflow', 'once_for': [{'array': False, 'key':
+            'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}],
+            'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'], 'email_addresses': ['ops@example.com'],
+            'notify_admins_and_owners': True, 'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields':
+            [{'array': True, 'description': 'The customer affected by this incident', 'id': '01FCNDV6P870EA6S7TK1DSYDG0',
+            'key': 'affected_customer', 'required': True, 'title': 'Affected customer', 'type': 'User'}], 'id':
+            '01FCNDV6P870EA6S7TK1DSYDG0', 'include_private_escalations': True, 'include_private_incidents': True, 'name':
+            'My little workflow', 'once_for': [{'array': False, 'key':
             'incident.custom_field["01FCNDV6P870EA6S7TK1DSYDG0"]', 'label': 'Incident -> Affected Team', 'type':
             'IncidentSeverity'}], 'owning_team_ids': ['01G0J1EXE7AXZ2C93K61WBPYEH'], 'private_incident_scope':
             'owning_teams', 'runs_from': '2021-08-17T13:28:57.801578Z', 'runs_on_incident_modes': ['standard', 'test',

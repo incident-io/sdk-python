@@ -23,6 +23,9 @@ if TYPE_CHECKING:
     from ..models.step_config_v2 import StepConfigV2
     from ..models.trigger_slim_v2 import TriggerSlimV2
     from ..models.workflow_delay_v2 import WorkflowDelayV2
+    from ..models.workflow_failure_notification_config_v2 import (
+        WorkflowFailureNotificationConfigV2,
+    )
     from ..models.workflow_form_field_v2 import WorkflowFormFieldV2
 
 
@@ -56,11 +59,13 @@ class WorkflowV2:
             'incident.severity'}}]}]}, 'navigate': {'reference': '1235', 'reference_label': 'Teams'}, 'operation_type':
             'navigate', 'parse': {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}, 'returns': {'array': True, 'type': 'IncidentStatus'}}], 'reference':
-            'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}], 'folder':
-            'My folder 01', 'form_fields': [{'array': True, 'description': 'The customer affected by this incident', 'id':
-            '01FCNDV6P870EA6S7TK1DSYDG0', 'key': 'affected_customer', 'required': True, 'title': 'Affected customer',
-            'type': 'User'}], 'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'include_private_escalations': True,
-            'include_private_incidents': True, 'name': 'My little workflow', 'once_for': [{'array': False, 'key':
+            'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}],
+            'failure_notification_config': {'chat_channel_ids': ['C02AW36C1M5'], 'email_addresses': ['ops@example.com'],
+            'notify_admins_and_owners': True, 'use_organization_defaults': False}, 'folder': 'My folder 01', 'form_fields':
+            [{'array': True, 'description': 'The customer affected by this incident', 'id': '01FCNDV6P870EA6S7TK1DSYDG0',
+            'key': 'affected_customer', 'required': True, 'title': 'Affected customer', 'type': 'User'}], 'id':
+            '01FCNDV6P870EA6S7TK1DSYDG0', 'include_private_escalations': True, 'include_private_incidents': True, 'name':
+            'My little workflow', 'once_for': [{'array': False, 'key':
             'incident.custom_field["01FCNDV6P870EA6S7TK1DSYDG0"]', 'label': 'Incident -> Affected Team', 'type':
             'IncidentSeverity'}], 'owning_team_ids': ['01G0J1EXE7AXZ2C93K61WBPYEH'], 'private_incident_scope':
             'owning_teams', 'runs_from': '2021-08-17T13:28:57.801578Z', 'runs_on_incident_modes': ['standard', 'test',
@@ -99,6 +104,9 @@ class WorkflowV2:
             'navigate', 'parse': {'returns': {'array': True, 'type': 'IncidentStatus'}, 'source':
             'metadata.annotations["github.com/repo"]'}, 'returns': {'array': True, 'type': 'IncidentStatus'}}], 'reference':
             'abc123', 'returns': {'array': True, 'type': 'IncidentStatus'}, 'root_reference': 'incident.status'}].
+        failure_notification_config (WorkflowFailureNotificationConfigV2):  Example: {'chat_channel_ids':
+            ['C02AW36C1M5'], 'email_addresses': ['ops@example.com'], 'notify_admins_and_owners': True,
+            'use_organization_defaults': False}.
         id (str): Unique identifier for the workflow Example: 01FCNDV6P870EA6S7TK1DSYDG0.
         include_private_escalations (bool): Whether to include private escalations Example: True.
         include_private_incidents (bool): DEPRECATED: use `private_incident_scope` instead. `true` when the workflow
@@ -141,6 +149,7 @@ class WorkflowV2:
     condition_groups: list[ConditionGroupV2]
     continue_on_step_error: bool
     expressions: list[ExpressionV2]
+    failure_notification_config: WorkflowFailureNotificationConfigV2
     id: str
     include_private_escalations: bool
     include_private_incidents: bool
@@ -175,6 +184,8 @@ class WorkflowV2:
         for expressions_item_data in self.expressions:
             expressions_item = expressions_item_data.to_dict()
             expressions.append(expressions_item)
+
+        failure_notification_config = self.failure_notification_config.to_dict()
 
         id = self.id
 
@@ -240,6 +251,7 @@ class WorkflowV2:
                 "condition_groups": condition_groups,
                 "continue_on_step_error": continue_on_step_error,
                 "expressions": expressions,
+                "failure_notification_config": failure_notification_config,
                 "id": id,
                 "include_private_escalations": include_private_escalations,
                 "include_private_incidents": include_private_incidents,
@@ -277,6 +289,9 @@ class WorkflowV2:
         from ..models.step_config_v2 import StepConfigV2
         from ..models.trigger_slim_v2 import TriggerSlimV2
         from ..models.workflow_delay_v2 import WorkflowDelayV2
+        from ..models.workflow_failure_notification_config_v2 import (
+            WorkflowFailureNotificationConfigV2,
+        )
         from ..models.workflow_form_field_v2 import WorkflowFormFieldV2
 
         d = dict(src_dict)
@@ -299,6 +314,10 @@ class WorkflowV2:
             expressions_item = ExpressionV2.from_dict(expressions_item_data)
 
             expressions.append(expressions_item)
+
+        failure_notification_config = WorkflowFailureNotificationConfigV2.from_dict(
+            d.pop("failure_notification_config")
+        )
 
         id = d.pop("id")
 
@@ -377,6 +396,7 @@ class WorkflowV2:
             condition_groups=condition_groups,
             continue_on_step_error=continue_on_step_error,
             expressions=expressions,
+            failure_notification_config=failure_notification_config,
             id=id,
             include_private_escalations=include_private_escalations,
             include_private_incidents=include_private_incidents,
