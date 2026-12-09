@@ -112,7 +112,8 @@
               "user_sessions_revoke",
               "users_viewer",
               "access_control_manage",
-              "audit_logs_viewer"
+              "audit_logs_viewer",
+              "incident_alerts_link"
             ],
             "example": "viewer",
             "type": "string",
@@ -394,7 +395,8 @@
                 "user_sessions_revoke",
                 "users_viewer",
                 "access_control_manage",
-                "audit_logs_viewer"
+                "audit_logs_viewer",
+                "incident_alerts_link"
               ],
               "example": "viewer",
               "type": "string"
@@ -830,7 +832,8 @@
                 "user_sessions_revoke",
                 "users_viewer",
                 "access_control_manage",
-                "audit_logs_viewer"
+                "audit_logs_viewer",
+                "incident_alerts_link"
               ],
               "example": "viewer",
               "type": "string"
@@ -110919,7 +110922,8 @@
                 "user_sessions_revoke",
                 "users_viewer",
                 "access_control_manage",
-                "audit_logs_viewer"
+                "audit_logs_viewer",
+                "incident_alerts_link"
               ],
               "example": "viewer",
               "type": "string",

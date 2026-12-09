@@ -14,6 +14,7 @@ class IdentityV1RolesItem(StrEnum):
     GLOBAL_ACCESS = "global_access"
     GLOSSARY_ENTRIES_MANAGE = "glossary_entries_manage"
     HEARTBEATS_PING = "heartbeats_ping"
+    INCIDENT_ALERTS_LINK = "incident_alerts_link"
     INCIDENT_CREATOR = "incident_creator"
     INCIDENT_EDITOR = "incident_editor"
     INCIDENT_MEMBERSHIPS_EDITOR = "incident_memberships_editor"
