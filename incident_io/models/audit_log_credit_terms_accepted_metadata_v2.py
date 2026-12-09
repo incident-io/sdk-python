@@ -13,18 +13,15 @@ T = TypeVar("T", bound="AuditLogCreditTermsAcceptedMetadataV2")
 class AuditLogCreditTermsAcceptedMetadataV2:
     """
     Example:
-        {'accepted_by_user_id': '01JV9EMFCFRGCFVNDWTBKT2EBR', 'on_demand_rate': '1.00 USD', 'terms_version':
-            '2026-12-15'}
+        {'accepted_by_user_id': '01JV9EMFCFRGCFVNDWTBKT2EBR', 'on_demand_rate': '1.00 USD'}
 
     Attributes:
         accepted_by_user_id (str): The ID of the user who accepted the terms Example: 01JV9EMFCFRGCFVNDWTBKT2EBR.
         on_demand_rate (str): The on-demand rate per credit shown when the terms were accepted Example: 1.00 USD.
-        terms_version (str): The version of the online terms that was accepted Example: 2026-12-15.
     """
 
     accepted_by_user_id: str
     on_demand_rate: str
-    terms_version: str
     additional_properties: dict[str, Any] = _attrs_field(init=False, factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
@@ -32,15 +29,12 @@ class AuditLogCreditTermsAcceptedMetadataV2:
 
         on_demand_rate = self.on_demand_rate
 
-        terms_version = self.terms_version
-
         field_dict: dict[str, Any] = {}
         field_dict.update(self.additional_properties)
         field_dict.update(
             {
                 "accepted_by_user_id": accepted_by_user_id,
                 "on_demand_rate": on_demand_rate,
-                "terms_version": terms_version,
             }
         )
 
@@ -53,12 +47,9 @@ class AuditLogCreditTermsAcceptedMetadataV2:
 
         on_demand_rate = d.pop("on_demand_rate")
 
-        terms_version = d.pop("terms_version")
-
         audit_log_credit_terms_accepted_metadata_v2 = cls(
             accepted_by_user_id=accepted_by_user_id,
             on_demand_rate=on_demand_rate,
-            terms_version=terms_version,
         )
 
         audit_log_credit_terms_accepted_metadata_v2.additional_properties = d

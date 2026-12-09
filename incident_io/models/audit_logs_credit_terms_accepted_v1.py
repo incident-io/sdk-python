@@ -26,9 +26,9 @@ class AuditLogsCreditTermsAcceptedV1:
         {'action': 'credit_terms.accepted', 'actor': {'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'metadata':
             {'user_base_role_slug': 'admin', 'user_custom_role_slugs': 'engineering,security'}, 'name': 'John Doe', 'type':
             'user'}, 'context': {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}, 'metadata':
-            {'accepted_by_user_id': '01JV9EMFCFRGCFVNDWTBKT2EBR', 'on_demand_rate': '1.00 USD', 'terms_version':
-            '2026-12-15'}, 'occurred_at': '2021-08-17T13:28:57.801578Z', 'targets': [{'id': '01FCNDV6P870EA6S7TK1DSYDG0',
-            'name': 'Credit terms (2026-12-15)', 'type': 'credit_terms_acceptance'}], 'version': 1}
+            {'accepted_by_user_id': '01JV9EMFCFRGCFVNDWTBKT2EBR', 'on_demand_rate': '1.00 USD'}, 'occurred_at':
+            '2021-08-17T13:28:57.801578Z', 'targets': [{'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Credit terms', 'type':
+            'credit_terms_acceptance'}], 'version': 1}
 
     Attributes:
         action (str): The type of log entry that this is Example: credit_terms.accepted.
@@ -36,10 +36,10 @@ class AuditLogsCreditTermsAcceptedV1:
             'admin', 'user_custom_role_slugs': 'engineering,security'}, 'name': 'John Doe', 'type': 'user'}.
         context (AuditLogEntryContextV2):  Example: {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}.
         metadata (AuditLogCreditTermsAcceptedMetadataV2):  Example: {'accepted_by_user_id':
-            '01JV9EMFCFRGCFVNDWTBKT2EBR', 'on_demand_rate': '1.00 USD', 'terms_version': '2026-12-15'}.
+            '01JV9EMFCFRGCFVNDWTBKT2EBR', 'on_demand_rate': '1.00 USD'}.
         occurred_at (datetime.datetime): When the entry occurred Example: 2021-08-17T13:28:57.801578Z.
         targets (list[AuditLogTargetV2]): The custom field that was created Example: [{'id':
-            '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Credit terms (2026-12-15)', 'type': 'credit_terms_acceptance'}].
+            '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Credit terms', 'type': 'credit_terms_acceptance'}].
         version (int): Which version the event is Example: 1.
     """
 
