@@ -633,6 +633,9 @@ from .audit_log_scim_group_seat_mapping_changed_metadata_v2 import (
 from .audit_log_status_page_approval_rule_updated_metadata_v2 import (
     AuditLogStatusPageApprovalRuleUpdatedMetadataV2,
 )
+from .audit_log_status_page_approval_rule_updated_metadata_v2v2 import (
+    AuditLogStatusPageApprovalRuleUpdatedMetadataV2V2,
+)
 from .audit_log_status_page_incident_update_approval_bypassed_metadata_v2 import (
     AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2,
 )
@@ -1499,6 +1502,9 @@ from .audit_logs_severity_updated_v1 import AuditLogsSeverityUpdatedV1
 from .audit_logs_severity_updated_v2 import AuditLogsSeverityUpdatedV2
 from .audit_logs_status_page_approval_rule_updated_v1 import (
     AuditLogsStatusPageApprovalRuleUpdatedV1,
+)
+from .audit_logs_status_page_approval_rule_updated_v2 import (
+    AuditLogsStatusPageApprovalRuleUpdatedV2,
 )
 from .audit_logs_status_page_created_v1 import AuditLogsStatusPageCreatedV1
 from .audit_logs_status_page_created_v2 import AuditLogsStatusPageCreatedV2
@@ -4105,6 +4111,7 @@ __all__ = (
     "AuditLogSCIMGroupSeatMappingChangedMetadataV2",
     "AuditLogScheduleOverrideMetadataV2",
     "AuditLogStatusPageApprovalRuleUpdatedMetadataV2",
+    "AuditLogStatusPageApprovalRuleUpdatedMetadataV2V2",
     "AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2",
     "AuditLogTargetV2",
     "AuditLogTargetV2Type",
@@ -4534,6 +4541,7 @@ __all__ = (
     "AuditLogsSeverityUpdatedV1",
     "AuditLogsSeverityUpdatedV2",
     "AuditLogsStatusPageApprovalRuleUpdatedV1",
+    "AuditLogsStatusPageApprovalRuleUpdatedV2",
     "AuditLogsStatusPageCreatedV1",
     "AuditLogsStatusPageCreatedV2",
     "AuditLogsStatusPageDeletedV1",
