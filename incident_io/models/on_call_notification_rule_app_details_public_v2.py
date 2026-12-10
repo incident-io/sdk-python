@@ -20,9 +20,9 @@ class OnCallNotificationRuleAppDetailsPublicV2:
         {'push_notification_criticality': 'critical'}
 
     Attributes:
-        push_notification_criticality (OnCallNotificationRuleAppDetailsPublicV2PushNotificationCriticality): Controls
-            the interruption level of push notifications. 'critical' bypasses Do Not Disturb, 'active' respects it. Example:
-            critical.
+        push_notification_criticality (OnCallNotificationRuleAppDetailsPublicV2PushNotificationCriticality): Push
+            notification criticality: whether push notifications bypass Do Not Disturb. 'critical' bypasses it, 'active'
+            respects it. Example: critical.
     """
 
     push_notification_criticality: (
