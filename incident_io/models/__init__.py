@@ -688,6 +688,7 @@ from .audit_log_user_role_membership_changed_metadata_v2 import (
 from .audit_log_user_scim_group_mapping_changed_metadata_v2 import (
     AuditLogUserSCIMGroupMappingChangedMetadataV2,
 )
+from .audit_log_workflow_changed_metadata_v2 import AuditLogWorkflowChangedMetadataV2
 from .audit_log_workflow_tested_metadata_v2 import AuditLogWorkflowTestedMetadataV2
 from .audit_logs_access_grant_archived_v1 import AuditLogsAccessGrantArchivedV1
 from .audit_logs_access_grant_created_v1 import AuditLogsAccessGrantCreatedV1
@@ -1691,11 +1692,13 @@ from .audit_logs_user_updated_v1 import AuditLogsUserUpdatedV1
 from .audit_logs_user_updated_v2 import AuditLogsUserUpdatedV2
 from .audit_logs_workflow_created_v1 import AuditLogsWorkflowCreatedV1
 from .audit_logs_workflow_created_v2 import AuditLogsWorkflowCreatedV2
+from .audit_logs_workflow_created_v3 import AuditLogsWorkflowCreatedV3
 from .audit_logs_workflow_deleted_v1 import AuditLogsWorkflowDeletedV1
 from .audit_logs_workflow_deleted_v2 import AuditLogsWorkflowDeletedV2
 from .audit_logs_workflow_tested_v1 import AuditLogsWorkflowTestedV1
 from .audit_logs_workflow_updated_v1 import AuditLogsWorkflowUpdatedV1
 from .audit_logs_workflow_updated_v2 import AuditLogsWorkflowUpdatedV2
+from .audit_logs_workflow_updated_v3 import AuditLogsWorkflowUpdatedV3
 from .call_route_allowed_caller_v2 import CallRouteAllowedCallerV2
 from .call_route_option_v2 import CallRouteOptionV2
 from .call_route_option_v2_digit import CallRouteOptionV2Digit
@@ -4140,6 +4143,7 @@ __all__ = (
     "AuditLogUserLoggedInMetadataV2",
     "AuditLogUserRoleMembershipChangedMetadataV2",
     "AuditLogUserSCIMGroupMappingChangedMetadataV2",
+    "AuditLogWorkflowChangedMetadataV2",
     "AuditLogWorkflowTestedMetadataV2",
     "AuditLogsAPIKeyCreatedV1",
     "AuditLogsAPIKeyCreatedV2",
@@ -4639,11 +4643,13 @@ __all__ = (
     "AuditLogsUserUpdatedV2",
     "AuditLogsWorkflowCreatedV1",
     "AuditLogsWorkflowCreatedV2",
+    "AuditLogsWorkflowCreatedV3",
     "AuditLogsWorkflowDeletedV1",
     "AuditLogsWorkflowDeletedV2",
     "AuditLogsWorkflowTestedV1",
     "AuditLogsWorkflowUpdatedV1",
     "AuditLogsWorkflowUpdatedV2",
+    "AuditLogsWorkflowUpdatedV3",
     "CallRouteAllowedCallerV2",
     "CallRouteOptionV2",
     "CallRouteOptionV2Digit",
