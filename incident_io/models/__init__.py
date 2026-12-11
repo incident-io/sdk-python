@@ -547,6 +547,9 @@ from .audit_log_mobile_key_archived_metadata_v2 import (
     AuditLogMobileKeyArchivedMetadataV2,
 )
 from .audit_log_mobile_key_created_metadata_v2 import AuditLogMobileKeyCreatedMetadataV2
+from .audit_log_mobile_session_lifetime_setting_updated_metadata_v2 import (
+    AuditLogMobileSessionLifetimeSettingUpdatedMetadataV2,
+)
 from .audit_log_on_call_notification_method_metadata_v2 import (
     AuditLogOnCallNotificationMethodMetadataV2,
 )
@@ -685,6 +688,7 @@ from .audit_log_user_role_membership_changed_metadata_v2 import (
 from .audit_log_user_scim_group_mapping_changed_metadata_v2 import (
     AuditLogUserSCIMGroupMappingChangedMetadataV2,
 )
+from .audit_log_workflow_tested_metadata_v2 import AuditLogWorkflowTestedMetadataV2
 from .audit_logs_access_grant_archived_v1 import AuditLogsAccessGrantArchivedV1
 from .audit_logs_access_grant_created_v1 import AuditLogsAccessGrantCreatedV1
 from .audit_logs_access_grant_setting_updated_v1 import (
@@ -1154,6 +1158,9 @@ from .audit_logs_mobile_intune_enabled_setting_updated_v2 import (
 )
 from .audit_logs_mobile_key_archived_v1 import AuditLogsMobileKeyArchivedV1
 from .audit_logs_mobile_key_created_v1 import AuditLogsMobileKeyCreatedV1
+from .audit_logs_mobile_session_lifetime_setting_updated_v1 import (
+    AuditLogsMobileSessionLifetimeSettingUpdatedV1,
+)
 from .audit_logs_nudge_created_v1 import AuditLogsNudgeCreatedV1
 from .audit_logs_nudge_created_v2 import AuditLogsNudgeCreatedV2
 from .audit_logs_nudge_deleted_v1 import AuditLogsNudgeDeletedV1
@@ -1686,6 +1693,7 @@ from .audit_logs_workflow_created_v1 import AuditLogsWorkflowCreatedV1
 from .audit_logs_workflow_created_v2 import AuditLogsWorkflowCreatedV2
 from .audit_logs_workflow_deleted_v1 import AuditLogsWorkflowDeletedV1
 from .audit_logs_workflow_deleted_v2 import AuditLogsWorkflowDeletedV2
+from .audit_logs_workflow_tested_v1 import AuditLogsWorkflowTestedV1
 from .audit_logs_workflow_updated_v1 import AuditLogsWorkflowUpdatedV1
 from .audit_logs_workflow_updated_v2 import AuditLogsWorkflowUpdatedV2
 from .call_route_allowed_caller_v2 import CallRouteAllowedCallerV2
@@ -4081,6 +4089,7 @@ __all__ = (
     "AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2",
     "AuditLogMobileKeyArchivedMetadataV2",
     "AuditLogMobileKeyCreatedMetadataV2",
+    "AuditLogMobileSessionLifetimeSettingUpdatedMetadataV2",
     "AuditLogOnCallNotificationMethodMetadataV2",
     "AuditLogOnCallNotificationPauseMetadataV2",
     "AuditLogOnCallUpsellRequestedMetadataV2",
@@ -4131,6 +4140,7 @@ __all__ = (
     "AuditLogUserLoggedInMetadataV2",
     "AuditLogUserRoleMembershipChangedMetadataV2",
     "AuditLogUserSCIMGroupMappingChangedMetadataV2",
+    "AuditLogWorkflowTestedMetadataV2",
     "AuditLogsAPIKeyCreatedV1",
     "AuditLogsAPIKeyCreatedV2",
     "AuditLogsAPIKeyCreatedV3",
@@ -4378,6 +4388,7 @@ __all__ = (
     "AuditLogsMobileIntuneEnabledSettingUpdatedV2",
     "AuditLogsMobileKeyArchivedV1",
     "AuditLogsMobileKeyCreatedV1",
+    "AuditLogsMobileSessionLifetimeSettingUpdatedV1",
     "AuditLogsNudgeCreatedV1",
     "AuditLogsNudgeCreatedV2",
     "AuditLogsNudgeDeletedV1",
@@ -4630,6 +4641,7 @@ __all__ = (
     "AuditLogsWorkflowCreatedV2",
     "AuditLogsWorkflowDeletedV1",
     "AuditLogsWorkflowDeletedV2",
+    "AuditLogsWorkflowTestedV1",
     "AuditLogsWorkflowUpdatedV1",
     "AuditLogsWorkflowUpdatedV2",
     "CallRouteAllowedCallerV2",
