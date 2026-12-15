@@ -668,6 +668,9 @@ from .audit_log_telemetry_data_source_queried_metadata_v2 import (
 from .audit_log_telemetry_data_source_queried_metadata_v2v2 import (
     AuditLogTelemetryDataSourceQueriedMetadataV2V2,
 )
+from .audit_log_telemetry_data_source_queried_metadata_v3v2 import (
+    AuditLogTelemetryDataSourceQueriedMetadataV3V2,
+)
 from .audit_log_telemetry_data_source_requested_metadata_v2 import (
     AuditLogTelemetryDataSourceRequestedMetadataV2,
 )
@@ -1623,6 +1626,9 @@ from .audit_logs_telemetry_data_source_queried_v2 import (
 )
 from .audit_logs_telemetry_data_source_queried_v3 import (
     AuditLogsTelemetryDataSourceQueriedV3,
+)
+from .audit_logs_telemetry_data_source_queried_v4 import (
+    AuditLogsTelemetryDataSourceQueriedV4,
 )
 from .audit_logs_telemetry_data_source_requested_v1 import (
     AuditLogsTelemetryDataSourceRequestedV1,
@@ -4140,6 +4146,7 @@ __all__ = (
     "AuditLogTelemetryDataSourcePassthroughChangedMetadataV2",
     "AuditLogTelemetryDataSourceQueriedMetadataV2",
     "AuditLogTelemetryDataSourceQueriedMetadataV2V2",
+    "AuditLogTelemetryDataSourceQueriedMetadataV3V2",
     "AuditLogTelemetryDataSourceRequestedMetadataV2",
     "AuditLogTelemetryDataSourceToolAccessChangedMetadataV2",
     "AuditLogTelemetryDataSourceToolOverridesChangedMetadataV2",
@@ -4608,6 +4615,7 @@ __all__ = (
     "AuditLogsTelemetryDataSourceQueriedV1",
     "AuditLogsTelemetryDataSourceQueriedV2",
     "AuditLogsTelemetryDataSourceQueriedV3",
+    "AuditLogsTelemetryDataSourceQueriedV4",
     "AuditLogsTelemetryDataSourceRequestedV1",
     "AuditLogsTelemetryDataSourceRequestedV2",
     "AuditLogsTelemetryDataSourceToolAccessChangedV1",
