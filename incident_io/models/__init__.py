@@ -1699,6 +1699,10 @@ from .audit_logs_workflow_tested_v1 import AuditLogsWorkflowTestedV1
 from .audit_logs_workflow_updated_v1 import AuditLogsWorkflowUpdatedV1
 from .audit_logs_workflow_updated_v2 import AuditLogsWorkflowUpdatedV2
 from .audit_logs_workflow_updated_v3 import AuditLogsWorkflowUpdatedV3
+from .bulk_upsert_entry_payload_v3 import BulkUpsertEntryPayloadV3
+from .bulk_upsert_entry_payload_v3_attribute_values import (
+    BulkUpsertEntryPayloadV3AttributeValues,
+)
 from .call_route_allowed_caller_v2 import CallRouteAllowedCallerV2
 from .call_route_option_v2 import CallRouteOptionV2
 from .call_route_option_v2_digit import CallRouteOptionV2Digit
@@ -1820,6 +1824,7 @@ from .call_transcript_entry_v2 import CallTranscriptEntryV2
 from .call_transcript_entry_v2_medium import CallTranscriptEntryV2Medium
 from .catalog_bulk_archive_entries_payload_v3 import CatalogBulkArchiveEntriesPayloadV3
 from .catalog_bulk_update_entries_payload_v3 import CatalogBulkUpdateEntriesPayloadV3
+from .catalog_bulk_upsert_entries_payload_v3 import CatalogBulkUpsertEntriesPayloadV3
 from .catalog_create_entry_payload_v2 import CatalogCreateEntryPayloadV2
 from .catalog_create_entry_payload_v2_attribute_values import (
     CatalogCreateEntryPayloadV2AttributeValues,
@@ -4650,6 +4655,8 @@ __all__ = (
     "AuditLogsWorkflowUpdatedV1",
     "AuditLogsWorkflowUpdatedV2",
     "AuditLogsWorkflowUpdatedV3",
+    "BulkUpsertEntryPayloadV3",
+    "BulkUpsertEntryPayloadV3AttributeValues",
     "CallRouteAllowedCallerV2",
     "CallRouteOptionV2",
     "CallRouteOptionV2Digit",
@@ -4731,6 +4738,7 @@ __all__ = (
     "CallTranscriptEntryV2Medium",
     "CatalogBulkArchiveEntriesPayloadV3",
     "CatalogBulkUpdateEntriesPayloadV3",
+    "CatalogBulkUpsertEntriesPayloadV3",
     "CatalogCreateEntryPayloadV2",
     "CatalogCreateEntryPayloadV2AttributeValues",
     "CatalogCreateEntryPayloadV3",

@@ -15,11 +15,12 @@ T = TypeVar("T", bound="AuditLogTelemetryDataSourceQueriedMetadataV2")
 class AuditLogTelemetryDataSourceQueriedMetadataV2:
     """
     Example:
-        {'access_mode': 'restricted', 'investigation_id': '01FCNDV6P870EA6S7TK1DSYDG0', 'outcome': 'granted', 'surface':
+        {'access_mode': 'default', 'investigation_id': '01FCNDV6P870EA6S7TK1DSYDG0', 'outcome': 'granted', 'surface':
             'chat'}
 
     Attributes:
-        access_mode (str): The data source's access mode at query time (default, restricted) Example: restricted.
+        access_mode (str): Deprecated: always default. Access grants decide who can query a data source. Example:
+            default.
         outcome (str): Whether the query was granted or denied Example: granted.
         surface (str): The product surface the query ran from (chat, investigation, explore, mcp_client, verify), or
             internal for system paths with no surface Example: chat.

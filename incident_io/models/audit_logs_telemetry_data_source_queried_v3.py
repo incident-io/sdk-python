@@ -26,7 +26,7 @@ class AuditLogsTelemetryDataSourceQueriedV3:
         {'action': 'telemetry_data_source.queried', 'actor': {'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'metadata':
             {'user_base_role_slug': 'admin', 'user_custom_role_slugs': 'engineering,security'}, 'name': 'John Doe', 'type':
             'user'}, 'context': {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}, 'metadata': {'access_mode':
-            'restricted', 'investigation_id': '01FCNDV6P870EA6S7TK1DSYDG0', 'outcome': 'granted', 'surface': 'chat',
+            'default', 'investigation_id': '01FCNDV6P870EA6S7TK1DSYDG0', 'outcome': 'granted', 'surface': 'chat',
             'telemetry_query_id': '01FCNDV6P870EA6S7TK1DSYDG0'}, 'occurred_at': '2021-08-17T13:28:57.801578Z', 'targets':
             [{'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Grafana Cloud', 'type': 'telemetry_data_source'}], 'version': 3}
 
@@ -35,7 +35,7 @@ class AuditLogsTelemetryDataSourceQueriedV3:
         actor (AuditLogActorV2):  Example: {'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'metadata': {'user_base_role_slug':
             'admin', 'user_custom_role_slugs': 'engineering,security'}, 'name': 'John Doe', 'type': 'user'}.
         context (AuditLogEntryContextV2):  Example: {'location': '1.2.3.4', 'user_agent': 'Chrome/91.0.4472.114'}.
-        metadata (AuditLogTelemetryDataSourceQueriedMetadataV2V2):  Example: {'access_mode': 'restricted',
+        metadata (AuditLogTelemetryDataSourceQueriedMetadataV2V2):  Example: {'access_mode': 'default',
             'investigation_id': '01FCNDV6P870EA6S7TK1DSYDG0', 'outcome': 'granted', 'surface': 'chat', 'telemetry_query_id':
             '01FCNDV6P870EA6S7TK1DSYDG0'}.
         occurred_at (datetime.datetime): When the entry occurred Example: 2021-08-17T13:28:57.801578Z.
