@@ -465,6 +465,7 @@ from .audit_log_access_grant_setting_changed_metadata_v2 import (
 from .audit_log_actor_metadata_v2 import AuditLogActorMetadataV2
 from .audit_log_actor_v2 import AuditLogActorV2
 from .audit_log_actor_v2_type import AuditLogActorV2Type
+from .audit_log_alert_rule_changed_metadata_v2 import AuditLogAlertRuleChangedMetadataV2
 from .audit_log_announcement_post_template_owning_teams_metadata_v2 import (
     AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2,
 )
@@ -747,8 +748,10 @@ from .audit_logs_alert_route_deleted_v2 import AuditLogsAlertRouteDeletedV2
 from .audit_logs_alert_route_updated_v1 import AuditLogsAlertRouteUpdatedV1
 from .audit_logs_alert_route_updated_v2 import AuditLogsAlertRouteUpdatedV2
 from .audit_logs_alert_rule_created_v1 import AuditLogsAlertRuleCreatedV1
+from .audit_logs_alert_rule_created_v2 import AuditLogsAlertRuleCreatedV2
 from .audit_logs_alert_rule_deleted_v1 import AuditLogsAlertRuleDeletedV1
 from .audit_logs_alert_rule_updated_v1 import AuditLogsAlertRuleUpdatedV1
+from .audit_logs_alert_rule_updated_v2 import AuditLogsAlertRuleUpdatedV2
 from .audit_logs_alert_schema_updated_v1 import AuditLogsAlertSchemaUpdatedV1
 from .audit_logs_alert_schema_updated_v2 import AuditLogsAlertSchemaUpdatedV2
 from .audit_logs_alert_scrubbed_v1 import AuditLogsAlertScrubbedV1
@@ -4075,6 +4078,7 @@ __all__ = (
     "AuditLogActorMetadataV2",
     "AuditLogActorV2",
     "AuditLogActorV2Type",
+    "AuditLogAlertRuleChangedMetadataV2",
     "AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2",
     "AuditLogAnnouncementRuleMetadataV2",
     "AuditLogCatalogAttributeUpdatedMetadataV2",
@@ -4198,8 +4202,10 @@ __all__ = (
     "AuditLogsAlertRouteUpdatedV1",
     "AuditLogsAlertRouteUpdatedV2",
     "AuditLogsAlertRuleCreatedV1",
+    "AuditLogsAlertRuleCreatedV2",
     "AuditLogsAlertRuleDeletedV1",
     "AuditLogsAlertRuleUpdatedV1",
+    "AuditLogsAlertRuleUpdatedV2",
     "AuditLogsAlertSchemaUpdatedV1",
     "AuditLogsAlertSchemaUpdatedV2",
     "AuditLogsAlertScrubbedV1",
