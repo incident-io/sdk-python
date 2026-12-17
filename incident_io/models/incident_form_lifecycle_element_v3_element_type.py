@@ -3,6 +3,7 @@ from enum import StrEnum
 
 class IncidentFormLifecycleElementV3ElementType(StrEnum):
     ANNOUNCE_RETRO_INCIDENT = "announce_retro_incident"
+    CREATE_RETRO_INCIDENT_CHANNEL = "create_retro_incident_channel"
     CUSTOM_FIELD = "custom_field"
     DIVIDER = "divider"
     ENTER_POST_INCIDENT_FLOW = "enter_post_incident_flow"
