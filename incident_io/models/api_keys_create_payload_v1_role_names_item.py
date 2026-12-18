@@ -9,6 +9,7 @@ class APIKeysCreatePayloadV1RoleNamesItem(StrEnum):
     CALL_TRANSCRIPTS_VIEWER = "call_transcripts_viewer"
     CATALOG_EDITOR = "catalog_editor"
     CATALOG_VIEWER = "catalog_viewer"
+    CODE_VIEWER = "code_viewer"
     CONNECTOR_TOOLS_USE = "connector_tools_use"
     DOCUMENTS_VIEWER = "documents_viewer"
     ESCALATION_CREATOR = "escalation_creator"
