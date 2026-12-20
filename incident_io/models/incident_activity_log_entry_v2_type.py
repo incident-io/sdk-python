@@ -62,6 +62,7 @@ class IncidentActivityLogEntryV2Type(StrEnum):
     SCRIBE_ADDED = "scribe_added"
     SCRIBE_REMOVED = "scribe_removed"
     SCRUB = "scrub"
+    SLACK_DECLARE_THREAD_MESSAGE = "slack_declare_thread_message"
     SLACK_IMAGE = "slack_image"
     SLACK_INFER_SENTRY = "slack_infer_sentry"
     SLACK_MESSAGE = "slack_message"
