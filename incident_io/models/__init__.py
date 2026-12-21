@@ -514,6 +514,9 @@ from .audit_log_extension_plugin_updated_metadata_v2 import (
 from .audit_log_hris_time_off_policy_updated_metadata_v2 import (
     AuditLogHrisTimeOffPolicyUpdatedMetadataV2,
 )
+from .audit_log_impersonation_opt_out_setting_updated_metadata_v2 import (
+    AuditLogImpersonationOptOutSettingUpdatedMetadataV2,
+)
 from .audit_log_incident_summary_config_updated_metadata_v2 import (
     AuditLogIncidentSummaryConfigUpdatedMetadataV2,
 )
@@ -974,6 +977,9 @@ from .audit_logs_hris_time_off_policy_updated_v1 import (
 )
 from .audit_logs_hris_time_off_policy_updated_v2 import (
     AuditLogsHrisTimeOffPolicyUpdatedV2,
+)
+from .audit_logs_impersonation_opt_out_setting_updated_v1 import (
+    AuditLogsImpersonationOptOutSettingUpdatedV1,
 )
 from .audit_logs_incident_call_setting_updated_v1 import (
     AuditLogsIncidentCallSettingUpdatedV1,
@@ -4096,6 +4102,7 @@ __all__ = (
     "AuditLogExtensionPluginUpdatedMetadataV2",
     "AuditLogHrisTimeOffPolicyUpdatedMetadataV2",
     "AuditLogIPAllowlistUpdatedMetadataV2",
+    "AuditLogImpersonationOptOutSettingUpdatedMetadataV2",
     "AuditLogIncidentSummaryConfigUpdatedMetadataV2",
     "AuditLogIncidentTypeDefaultTeamsMetadataV2",
     "AuditLogIncidentUpdateConfigUpdatedMetadataV2",
@@ -4324,6 +4331,7 @@ __all__ = (
     "AuditLogsHrisTimeOffPolicyUpdatedV2",
     "AuditLogsIPAllowlistUpdatedV1",
     "AuditLogsIPAllowlistUpdatedV2",
+    "AuditLogsImpersonationOptOutSettingUpdatedV1",
     "AuditLogsIncidentCallSettingUpdatedV1",
     "AuditLogsIncidentCallSettingUpdatedV2",
     "AuditLogsIncidentCallTranscriptionSessionDeletedV1",
