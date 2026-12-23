@@ -30,10 +30,10 @@ class UserWithRolesV2:
 
     Attributes:
         base_role (AccessGroupV2): An access group is a named group of users. Access grants give a group its
-            privileges, and every member of the group gets them.
+            permissions, and every member of the group gets them.
 
             Every organisation has base groups (Owner, Admin and Standard), which can be listed and
-            granted privileges but not changed or deleted. Membership is managed in the dashboard or
+            granted permissions but not changed or deleted. Membership is managed in the dashboard or
             through SCIM, not through this API. Example: {'description': 'Engineers who run the platform and its tooling',
             'id': '01FCNDV6P870EA6S7TK1DSYDG0', 'name': 'Platform team', 'slug': 'platform-team', 'type': 'custom'}.
         custom_roles (list[AccessGroupV2]): The custom access groups the user is in Example: [{'description': 'Engineers
