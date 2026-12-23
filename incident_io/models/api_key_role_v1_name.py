@@ -3,6 +3,8 @@ from enum import StrEnum
 
 class APIKeyRoleV1Name(StrEnum):
     ACCESS_CONTROL_MANAGE = "access_control_manage"
+    ACCESS_GRANTS_MANAGE = "access_grants_manage"
+    ACCESS_GROUPS_MANAGE = "access_groups_manage"
     ACT_ON_BEHALF_OF_USERS = "act_on_behalf_of_users"
     API_KEYS_MANAGE = "api_keys_manage"
     AUDIT_LOGS_VIEWER = "audit_logs_viewer"
