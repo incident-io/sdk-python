@@ -6,6 +6,7 @@ class APIKeysCreatePayloadV1RoleNamesItem(StrEnum):
     ACCESS_GRANTS_MANAGE = "access_grants_manage"
     ACCESS_GROUPS_MANAGE = "access_groups_manage"
     ACT_ON_BEHALF_OF_USERS = "act_on_behalf_of_users"
+    AGENT_PRINCIPALS_MANAGE = "agent_principals_manage"
     API_KEYS_MANAGE = "api_keys_manage"
     AUDIT_LOGS_VIEWER = "audit_logs_viewer"
     CALL_TRANSCRIPTS_VIEWER = "call_transcripts_viewer"
