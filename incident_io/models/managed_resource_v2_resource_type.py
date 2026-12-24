@@ -4,6 +4,7 @@ from enum import StrEnum
 class ManagedResourceV2ResourceType(StrEnum):
     ACCESS_GRANT = "access_grant"
     ACCESS_GROUP = "access_group"
+    AGENT_PRINCIPAL = "agent_principal"
     ALERT_GROUPING_PREFERENCE = "alert_grouping_preference"
     ALERT_ROUTE = "alert_route"
     ALERT_RULE = "alert_rule"
