@@ -532,6 +532,9 @@ from .audit_log_integration_updated_metadata_v2 import (
 from .audit_log_investigation_config_updated_metadata_v2 import (
     AuditLogInvestigationConfigUpdatedMetadataV2,
 )
+from .audit_log_investigation_config_updated_metadata_v3v2 import (
+    AuditLogInvestigationConfigUpdatedMetadataV3V2,
+)
 from .audit_log_investigation_trigger_metadata_v2 import (
     AuditLogInvestigationTriggerMetadataV2,
 )
@@ -1118,6 +1121,9 @@ from .audit_logs_investigation_config_updated_v1 import (
 )
 from .audit_logs_investigation_config_updated_v2 import (
     AuditLogsInvestigationConfigUpdatedV2,
+)
+from .audit_logs_investigation_config_updated_v3 import (
+    AuditLogsInvestigationConfigUpdatedV3,
 )
 from .audit_logs_investigation_trigger_created_v1 import (
     AuditLogsInvestigationTriggerCreatedV1,
@@ -4114,6 +4120,7 @@ __all__ = (
     "AuditLogIncidentUpdateConfigUpdatedMetadataV2",
     "AuditLogIntegrationUpdatedMetadataV2",
     "AuditLogInvestigationConfigUpdatedMetadataV2",
+    "AuditLogInvestigationConfigUpdatedMetadataV3V2",
     "AuditLogInvestigationTriggerMetadataV2",
     "AuditLogMicrosoftEntraTenantLinkedMetadataV2",
     "AuditLogMicrosoftEntraTenantUnlinkedMetadataV2",
@@ -4406,6 +4413,7 @@ __all__ = (
     "AuditLogsInternalStatusPageUpdatedV2",
     "AuditLogsInvestigationConfigUpdatedV1",
     "AuditLogsInvestigationConfigUpdatedV2",
+    "AuditLogsInvestigationConfigUpdatedV3",
     "AuditLogsInvestigationTriggerCreatedV1",
     "AuditLogsInvestigationTriggerCreatedV2",
     "AuditLogsInvestigationTriggerDeletedV1",
