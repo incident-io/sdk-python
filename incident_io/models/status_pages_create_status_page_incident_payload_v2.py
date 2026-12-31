@@ -25,9 +25,9 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
     """
     Example:
         {'component_statuses': [{'component_id': '01FCNDV6P870EA6S7TK1DSYDG2', 'component_status': 'operational'}],
-            'idempotency_key': 'alert-12345-abcde', 'incident_status': 'investigating', 'message': 'We are currently
-            investigating reports of elevated error rates affecting our API.', 'name': 'Elevated API latency',
-            'notify_subscribers': True, 'status_page_id': '01FCNDV6P870EA6S7TK1DSYDG0'}
+            'idempotency_key': 'alert-12345-abcde', 'incident_id': '01FDAG4SAP5TYPT98WGR2N7W91', 'incident_status':
+            'investigating', 'message': 'We are currently investigating reports of elevated error rates affecting our API.',
+            'name': 'Elevated API latency', 'notify_subscribers': True, 'status_page_id': '01FCNDV6P870EA6S7TK1DSYDG0'}
 
     Attributes:
         idempotency_key (str): A unique key to de-duplicate requests. If you send a request with an idempotency_key that
@@ -45,6 +45,8 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
         component_statuses (list[StatusPageIncidentAffectedComponentV2] | Unset): An array of mappings from component ID
             to current component status Example: [{'component_id': '01FCNDV6P870EA6S7TK1DSYDG2', 'component_status':
             'operational'}].
+        incident_id (str | Unset): ID of an incident to link to this status page incident. Example:
+            01FDAG4SAP5TYPT98WGR2N7W91.
     """
 
     idempotency_key: str
@@ -54,6 +56,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
     notify_subscribers: bool
     status_page_id: str
     component_statuses: list[StatusPageIncidentAffectedComponentV2] | Unset = UNSET
+    incident_id: str | Unset = UNSET
     additional_properties: dict[str, Any] = _attrs_field(init=False, factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
@@ -76,6 +79,8 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
                 component_statuses_item = component_statuses_item_data.to_dict()
                 component_statuses.append(component_statuses_item)
 
+        incident_id = self.incident_id
+
         field_dict: dict[str, Any] = {}
         field_dict.update(self.additional_properties)
         field_dict.update(
@@ -90,6 +95,8 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
         )
         if component_statuses is not UNSET:
             field_dict["component_statuses"] = component_statuses
+        if incident_id is not UNSET:
+            field_dict["incident_id"] = incident_id
 
         return field_dict
 
@@ -127,6 +134,8 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
 
                 component_statuses.append(component_statuses_item)
 
+        incident_id = d.pop("incident_id", UNSET)
+
         status_pages_create_status_page_incident_payload_v2 = cls(
             idempotency_key=idempotency_key,
             incident_status=incident_status,
@@ -135,6 +144,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2:
             notify_subscribers=notify_subscribers,
             status_page_id=status_page_id,
             component_statuses=component_statuses,
+            incident_id=incident_id,
         )
 
         status_pages_create_status_page_incident_payload_v2.additional_properties = d
