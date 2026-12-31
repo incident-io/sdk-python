@@ -3351,6 +3351,12 @@ from .status_pages_create_status_page_retrospective_incident_payload_v2 import (
 from .status_pages_create_status_page_retrospective_incident_result_v2 import (
     StatusPagesCreateStatusPageRetrospectiveIncidentResultV2,
 )
+from .status_pages_link_incidents_to_status_page_incident_payload_v2 import (
+    StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2,
+)
+from .status_pages_link_incidents_to_status_page_incident_result_v2 import (
+    StatusPagesLinkIncidentsToStatusPageIncidentResultV2,
+)
 from .status_pages_list_response_incidents_result_v1 import (
     StatusPagesListResponseIncidentsResultV1,
 )
@@ -5750,6 +5756,8 @@ __all__ = (
     "StatusPagesCreateStatusPageMaintenanceUpdateResultV2",
     "StatusPagesCreateStatusPageRetrospectiveIncidentPayloadV2",
     "StatusPagesCreateStatusPageRetrospectiveIncidentResultV2",
+    "StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2",
+    "StatusPagesLinkIncidentsToStatusPageIncidentResultV2",
     "StatusPagesListResponseIncidentsResultV1",
     "StatusPagesListStatusPageIncidentsResultV2",
     "StatusPagesListStatusPageMaintenancesResultV2",
